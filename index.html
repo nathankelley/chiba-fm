@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CHIBA FM — Atmospheric Music &amp; Imagined Worlds</title>
+  <meta name="description" content="CHIBA FM — Long-form atmospheric cyberpunk music compilations, retro-futuristic anime artwork, and 4K digital wallpaper collections." />
+  <style>
+    :root {
+      --bg: #0b0d14;
+      --panel: #121622;
+      --border: #232b3e;
+      --text: #e8ecf5;
+      --muted: #8f9db8;
+      --pink: #e6347a;
+      --cyan: #38e4ff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Inter, sans-serif;
+      background:
+        radial-gradient(circle at 18% 15%, rgba(230, 52, 122, 0.16), transparent 42%),
+        radial-gradient(circle at 82% 80%, rgba(56, 228, 255, 0.12), transparent 45%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 48px 20px 36px;
+    }
+    .container {
+      width: 100%;
+      max-width: 760px;
+    }
+    .card {
+      background: rgba(18, 22, 34, 0.92);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 40px 36px;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.48);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      border: 1px solid rgba(56, 228, 255, 0.35);
+      background: rgba(56, 228, 255, 0.08);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      letter-spacing: 0.14em;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .tagline {
+      font-size: 1.1rem;
+      color: var(--muted);
+      margin-bottom: 28px;
+    }
+    .links {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+    .btn {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      text-decoration: none;
+      color: var(--text);
+      background: #181e2e;
+      border: 1px solid #2b354d;
+      border-radius: 10px;
+      padding: 14px 16px;
+      transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+    }
+    .btn:hover {
+      transform: translateY(-2px);
+      border-color: var(--cyan);
+      background: #1d2538;
+    }
+    .btn.primary {
+      border-color: rgba(230, 52, 122, 0.65);
+      background: linear-gradient(135deg, rgba(230, 52, 122, 0.22), rgba(24, 30, 46, 0.95));
+    }
+    .btn.primary:hover {
+      border-color: var(--pink);
+    }
+    .btn-title {
+      font-weight: 600;
+      font-size: 0.98rem;
+    }
+    .btn-sub {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .about {
+      border-top: 1px solid var(--border);
+      padding-top: 24px;
+      display: grid;
+      gap: 14px;
+      color: #c8d1e4;
+      font-size: 0.95rem;
+    }
+    .about h2 {
+      font-size: 0.9rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--cyan);
+    }
+    footer {
+      margin-top: 26px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.86rem;
+      color: var(--muted);
+      padding: 0 6px;
+    }
+    footer a {
+      color: var(--cyan);
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+    .footer-links {
+      display: flex;
+      gap: 18px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <div class="badge">CHIBA FM · OFFICIAL STUDIO HUB</div>
+      <h1>CHIBA FM</h1>
+      <p class="tagline">Atmospheric music. Imagined worlds.</p>
+
+      <nav class="links" aria-label="Official CHIBA FM Links">
+        <a class="btn primary" href="https://www.youtube.com/@CHIBA-fm" target="_blank" rel="noopener noreferrer">
+          <span class="btn-title">YouTube Channel</span>
+          <span class="btn-sub">@CHIBA-fm · 2-Hour Signal Mixes</span>
+        </a>
+        <a class="btn" href="https://ko-fi.com/chiba_customs/shop" target="_blank" rel="noopener noreferrer">
+          <span class="btn-title">Official Art Shop</span>
+          <span class="btn-sub">4K UHD &amp; High-Fidelity Wallpapers</span>
+        </a>
+        <a class="btn" href="https://x.com/chibafm" target="_blank" rel="noopener noreferrer">
+          <span class="btn-title">X (Twitter)</span>
+          <span class="btn-sub">@chibafm · Artwork Archives</span>
+        </a>
+      </nav>
+
+      <div class="about">
+        <h2>About Chiba FM &amp; SIGNAL Studio</h2>
+        <p>
+          Chiba FM is an independent audiovisual project crafting long-form cyberpunk synthwave,
+          dark ambient, dreamwave, and atmospheric drum &amp; bass sessions paired with curated
+          retro-futuristic anime artwork.
+        </p>
+        <p>
+          <strong>Chiba FM SIGNAL Studio</strong> is our private local desktop production and publishing
+          tool used exclusively by Chiba FM to master audio-reactive videos, prepare high-resolution
+          wallpaper collections, and publish original Chiba FM artwork to our official channels.
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Chiba FM</span>
+      <div class="footer-links">
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="mailto:contact.chiba@gmail.com">contact.chiba@gmail.com</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
