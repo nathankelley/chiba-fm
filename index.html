@@ -139,6 +139,25 @@
       font-size: 0.88rem;
       color: var(--muted);
     }
+    .gallery-tools {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    .search-box {
+      background: #141927;
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      min-width: 220px;
+      outline: none;
+    }
+    .search-box:focus {
+      border-color: var(--cyan);
+    }
     .filters {
       display: flex;
       flex-wrap: wrap;
@@ -347,7 +366,10 @@
     <section class="gallery-section" aria-label="Artwork Gallery">
       <div class="gallery-head">
         <h2>Visual Archive</h2>
-        <span id="galleryCount" class="gallery-meta">Loading archive...</span>
+        <div class="gallery-tools">
+          <input id="searchInput" class="search-box" type="search" placeholder="Search artworks or SIGNAL..." aria-label="Search artworks" />
+          <span id="galleryCount" class="gallery-meta">Loading archive...</span>
+        </div>
       </div>
       <div id="filterBar" class="filters"></div>
       <div id="galleryGrid" class="grid"></div>
@@ -389,6 +411,7 @@
       const grid = document.getElementById("galleryGrid");
       const filterBar = document.getElementById("filterBar");
       const countEl = document.getElementById("galleryCount");
+      const searchInput = document.getElementById("searchInput");
       const lb = document.getElementById("lightbox");
       const lbImg = document.getElementById("lbImg");
       const lbTitle = document.getElementById("lbTitle");
@@ -399,7 +422,13 @@
       let allItems = [];
       let visibleItems = [];
       let activeFilter = "ALL";
+      let searchQuery = "";
       let currentIdx = -1;
+
+      searchInput.addEventListener("input", (e) => {
+        searchQuery = (e.target.value || "").trim().toLowerCase();
+        renderGrid();
+      });
 
       function renderFilters() {
         filterBar.innerHTML = "";
@@ -420,10 +449,14 @@
       }
 
       function renderGrid() {
-        visibleItems =
-          activeFilter === "ALL"
-            ? allItems
-            : allItems.filter((i) => (i.signal_short || i.signal) === activeFilter);
+        visibleItems = allItems.filter((i) => {
+          const matchesSig =
+            activeFilter === "ALL" || (i.signal_short || i.signal) === activeFilter;
+          if (!matchesSig) return false;
+          if (!searchQuery) return true;
+          const hay = `${i.title || ""} ${i.signal || ""} ${i.signal_short || ""}`.toLowerCase();
+          return hay.includes(searchQuery);
+        });
 
         countEl.textContent =
           visibleItems.length === 1

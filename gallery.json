@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "brand": "CHIBA FM",
-  "updated_at": "2026-12-30T01:51:43+00:00",
-  "total_items": 61,
-  "total_mb": 20.23,
+  "updated_at": "2026-12-30T01:55:41+00:00",
+  "total_items": 471,
+  "total_mb": 153.53,
   "items": [
     {
       "id": "SIGNAL_035_Amber-Eyed_Pilot_in_Neon_Rain",
@@ -612,6 +612,4106 @@
       "signal_short": "SIGNAL 030",
       "group": "Extras",
       "image": "gallery/SIGNAL_030/Velvet_Muse_Over_Twilight_Waters.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_029_Starlit_Muse_Beneath_a_Sleeping_Titan",
+      "title": "Starlit Muse Beneath a Sleeping Titan",
+      "signal": "Signal_029 - The Sleeping Colossi - Cinematic Ambient Spacewave",
+      "signal_short": "SIGNAL 029",
+      "group": "Main",
+      "image": "gallery/SIGNAL_029/Starlit_Muse_Beneath_a_Sleeping_Titan.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_029_ChatGPT_Image_Dec_26_2026_12_11_10_AM",
+      "title": "SIGNAL 029 — Archive Study #02",
+      "signal": "Signal_029 - The Sleeping Colossi - Cinematic Ambient Spacewave",
+      "signal_short": "SIGNAL 029",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_029/ChatGPT_Image_Dec_26_2026_12_11_10_AM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_029_ChatGPT_Image_Dec_26_2026_12_18_25_AM",
+      "title": "SIGNAL 029 — Archive Study #03",
+      "signal": "Signal_029 - The Sleeping Colossi - Cinematic Ambient Spacewave",
+      "signal_short": "SIGNAL 029",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_029/ChatGPT_Image_Dec_26_2026_12_18_25_AM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_029_ChatGPT_Image_Dec_26_2026_12_23_15_AM",
+      "title": "SIGNAL 029 — Archive Study #04",
+      "signal": "Signal_029 - The Sleeping Colossi - Cinematic Ambient Spacewave",
+      "signal_short": "SIGNAL 029",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_029/ChatGPT_Image_Dec_26_2026_12_23_15_AM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_029_Explorer_at_the_Sleeping_Titan",
+      "title": "Explorer at the Sleeping Titan",
+      "signal": "Signal_029 - The Sleeping Colossi - Cinematic Ambient Spacewave",
+      "signal_short": "SIGNAL 029",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_029/Explorer_at_the_Sleeping_Titan.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_029_Frostbound_Beauty_Before_a_Sleeping_Titan",
+      "title": "Frostbound Beauty Before a Sleeping Titan",
+      "signal": "Signal_029 - The Sleeping Colossi - Cinematic Ambient Spacewave",
+      "signal_short": "SIGNAL 029",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_029/Frostbound_Beauty_Before_a_Sleeping_Titan.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_029_Moonlit_Scout_Before_the_Sleeping_Titan",
+      "title": "Moonlit Scout Before the Sleeping Titan",
+      "signal": "Signal_029 - The Sleeping Colossi - Cinematic Ambient Spacewave",
+      "signal_short": "SIGNAL 029",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_029/Moonlit_Scout_Before_the_Sleeping_Titan.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_029_Starlit_Observatory_and_Sleeping_Titan",
+      "title": "Starlit Observatory and Sleeping Titan",
+      "signal": "Signal_029 - The Sleeping Colossi - Cinematic Ambient Spacewave",
+      "signal_short": "SIGNAL 029",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_029/Starlit_Observatory_and_Sleeping_Titan.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_028_Rainy_window_glowing_bracelet",
+      "title": "Rainy window, glowing bracelet",
+      "signal": "Signal_028 - Memory Exchange - Dreamwave",
+      "signal_short": "SIGNAL 028",
+      "group": "Main",
+      "image": "gallery/SIGNAL_028/Rainy_window_glowing_bracelet.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_028_Amber_Prisms_in_the_Mirror_Archive",
+      "title": "Amber Prisms in the Mirror Archive",
+      "signal": "Signal_028 - Memory Exchange - Dreamwave",
+      "signal_short": "SIGNAL 028",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_028/Amber_Prisms_in_the_Mirror_Archive.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_028_ChatGPT_Image_Dec_25_2026_11_40_03_PM",
+      "title": "SIGNAL 028 — Archive Study #03",
+      "signal": "Signal_028 - Memory Exchange - Dreamwave",
+      "signal_short": "SIGNAL 028",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_028/ChatGPT_Image_Dec_25_2026_11_40_03_PM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_028_ChatGPT_Image_Dec_26_2026_12_03_14_AM",
+      "title": "SIGNAL 028 — Archive Study #04",
+      "signal": "Signal_028 - Memory Exchange - Dreamwave",
+      "signal_short": "SIGNAL 028",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_028/ChatGPT_Image_Dec_26_2026_12_03_14_AM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_028_ChatGPT_Image_Dec_26_2026_12_03_18_AM",
+      "title": "SIGNAL 028 — Archive Study #05",
+      "signal": "Signal_028 - Memory Exchange - Dreamwave",
+      "signal_short": "SIGNAL 028",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_028/ChatGPT_Image_Dec_26_2026_12_03_18_AM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_028_ChatGPT_Image_Dec_26_2026_12_22_38_AM",
+      "title": "SIGNAL 028 — Archive Study #06",
+      "signal": "Signal_028 - Memory Exchange - Dreamwave",
+      "signal_short": "SIGNAL 028",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_028/ChatGPT_Image_Dec_26_2026_12_22_38_AM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_028_Memory_Orbs_in_the_Moonlit_Sanctuary",
+      "title": "Memory Orbs in the Moonlit Sanctuary",
+      "signal": "Signal_028 - Memory Exchange - Dreamwave",
+      "signal_short": "SIGNAL 028",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_028/Memory_Orbs_in_the_Moonlit_Sanctuary.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_028_Projector-lit_memory_reverie",
+      "title": "Projector lit memory reverie",
+      "signal": "Signal_028 - Memory Exchange - Dreamwave",
+      "signal_short": "SIGNAL 028",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_028/Projector-lit_memory_reverie.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_028_Rainlit_Memory_Lounge",
+      "title": "Rainlit Memory Lounge",
+      "signal": "Signal_028 - Memory Exchange - Dreamwave",
+      "signal_short": "SIGNAL 028",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_028/Rainlit_Memory_Lounge.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_028_Rainy_Midnight_Memory_Exchange",
+      "title": "Rainy Midnight Memory Exchange",
+      "signal": "Signal_028 - Memory Exchange - Dreamwave",
+      "signal_short": "SIGNAL 028",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_028/Rainy_Midnight_Memory_Exchange.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_028_Rainy_Rooftop_Amber_Memories",
+      "title": "Rainy Rooftop, Amber Memories",
+      "signal": "Signal_028 - Memory Exchange - Dreamwave",
+      "signal_short": "SIGNAL 028",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_028/Rainy_Rooftop_Amber_Memories.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_028_Rose-eyed_girl_among_sunset_monoliths",
+      "title": "Rose eyed girl among sunset monoliths",
+      "signal": "Signal_028 - Memory Exchange - Dreamwave",
+      "signal_short": "SIGNAL 028",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_028/Rose-eyed_girl_among_sunset_monoliths.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_028_Twilight_Memory_Ribbons",
+      "title": "Twilight Memory Ribbons",
+      "signal": "Signal_028 - Memory Exchange - Dreamwave",
+      "signal_short": "SIGNAL 028",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_028/Twilight_Memory_Ribbons.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_028_Twilight_Muse_and_Glass_Monoliths",
+      "title": "Twilight Muse and Glass Monoliths",
+      "signal": "Signal_028 - Memory Exchange - Dreamwave",
+      "signal_short": "SIGNAL 028",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_028/Twilight_Muse_and_Glass_Monoliths.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_028_Wistful_Passenger_in_a_Rainy_Coupe",
+      "title": "Wistful Passenger in a Rainy Coupe",
+      "signal": "Signal_028 - Memory Exchange - Dreamwave",
+      "signal_short": "SIGNAL 028",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_028/Wistful_Passenger_in_a_Rainy_Coupe.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_027_Crimson-Copper_Rider_on_the_Bullet_Train",
+      "title": "Crimson Copper Rider on the Bullet Train",
+      "signal": "Signal_027 - Symbiotic Express - Atmosopheric DnB",
+      "signal_short": "SIGNAL 027",
+      "group": "Main",
+      "image": "gallery/SIGNAL_027/Crimson-Copper_Rider_on_the_Bullet_Train.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_027_Amber-Eyed_Rider_in_Neon_Transit",
+      "title": "Amber Eyed Rider in Neon Transit",
+      "signal": "Signal_027 - Symbiotic Express - Atmosopheric DnB",
+      "signal_short": "SIGNAL 027",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_027/Amber-Eyed_Rider_in_Neon_Transit.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_027_Emerald-eyed_sky-rail_rider",
+      "title": "Emerald eyed sky rail rider",
+      "signal": "Signal_027 - Symbiotic Express - Atmosopheric DnB",
+      "signal_short": "SIGNAL 027",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_027/Emerald-eyed_sky-rail_rider.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_027_Lanternlit_sky-tree_express",
+      "title": "Lanternlit sky tree express",
+      "signal": "Signal_027 - Symbiotic Express - Atmosopheric DnB",
+      "signal_short": "SIGNAL 027",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_027/Lanternlit_sky-tree_express.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_027_Luminous_Rider_Through_the_Undersea_Tunnel",
+      "title": "Luminous Rider Through the Undersea Tunnel",
+      "signal": "Signal_027 - Symbiotic Express - Atmosopheric DnB",
+      "signal_short": "SIGNAL 027",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_027/Luminous_Rider_Through_the_Undersea_Tunnel.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_027_Misty_Dawn_Sleeper_Car",
+      "title": "Misty Dawn Sleeper Car",
+      "signal": "Signal_027 - Symbiotic Express - Atmosopheric DnB",
+      "signal_short": "SIGNAL 027",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_027/Misty_Dawn_Sleeper_Car.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_027_Neon_Hoverbike_vs_Glass_Express",
+      "title": "Neon Hoverbike vs. Glass Express",
+      "signal": "Signal_027 - Symbiotic Express - Atmosopheric DnB",
+      "signal_short": "SIGNAL 027",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_027/Neon_Hoverbike_vs_Glass_Express.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_027_Neon_Rider_on_the_Symbiotic_Express",
+      "title": "Neon Rider on the Symbiotic Express",
+      "signal": "Signal_027 - Symbiotic Express - Atmosopheric DnB",
+      "signal_short": "SIGNAL 027",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_027/Neon_Rider_on_the_Symbiotic_Express.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_027_Sky-rail_heroine_vaults_through_golden_clouds",
+      "title": "Sky rail heroine vaults through golden clouds",
+      "signal": "Signal_027 - Symbiotic Express - Atmosopheric DnB",
+      "signal_short": "SIGNAL 027",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_027/Sky-rail_heroine_vaults_through_golden_clouds.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_027_Sunset_Platform_Botanical_Express",
+      "title": "Sunset Platform, Botanical Express",
+      "signal": "Signal_027 - Symbiotic Express - Atmosopheric DnB",
+      "signal_short": "SIGNAL 027",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_027/Sunset_Platform_Botanical_Express.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_026_Retro_sky-ring_glider_pilot",
+      "title": "Retro sky ring glider pilot",
+      "signal": "Signal_026 - Gravity Playground - Melodic Synthwave",
+      "signal_short": "SIGNAL 026",
+      "group": "Main",
+      "image": "gallery/SIGNAL_026/Retro_sky-ring_glider_pilot.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_026_ChatGPT_Image_Dec_25_2026_03_45_07_AM",
+      "title": "SIGNAL 026 — Archive Study #02",
+      "signal": "Signal_026 - Gravity Playground - Melodic Synthwave",
+      "signal_short": "SIGNAL 026",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_026/ChatGPT_Image_Dec_25_2026_03_45_07_AM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_026_Chrome_orbit_muse",
+      "title": "Chrome orbit muse",
+      "signal": "Signal_026 - Gravity Playground - Melodic Synthwave",
+      "signal_short": "SIGNAL 026",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_026/Chrome_orbit_muse.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_026_Chrome_Sunset_Zero-G_Lounge",
+      "title": "Chrome Sunset Zero G Lounge",
+      "signal": "Signal_026 - Gravity Playground - Melodic Synthwave",
+      "signal_short": "SIGNAL 026",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_026/Chrome_Sunset_Zero-G_Lounge.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_026_City_Pop_Above_the_Clouds",
+      "title": "City Pop Above the Clouds",
+      "signal": "Signal_026 - Gravity Playground - Melodic Synthwave",
+      "signal_short": "SIGNAL 026",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_026/City_Pop_Above_the_Clouds.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_026_City_Pop_Above_the_Clouds1",
+      "title": "City Pop Above the Clouds1",
+      "signal": "Signal_026 - Gravity Playground - Melodic Synthwave",
+      "signal_short": "SIGNAL 026",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_026/City_Pop_Above_the_Clouds1.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_026_Gravity_Ring_Stunt_Pilot",
+      "title": "Gravity Ring Stunt Pilot",
+      "signal": "Signal_026 - Gravity Playground - Melodic Synthwave",
+      "signal_short": "SIGNAL 026",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_026/Gravity_Ring_Stunt_Pilot.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_026_Jade-eyed_woman_in_orbital_panorama",
+      "title": "Jade eyed woman in orbital panorama",
+      "signal": "Signal_026 - Gravity Playground - Melodic Synthwave",
+      "signal_short": "SIGNAL 026",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_026/Jade-eyed_woman_in_orbital_panorama.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_026_Monocled_anime_pilot_with_sapphire_eyes",
+      "title": "Monocled anime pilot with sapphire eyes",
+      "signal": "Signal_026 - Gravity Playground - Melodic Synthwave",
+      "signal_short": "SIGNAL 026",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_026/Monocled_anime_pilot_with_sapphire_eyes.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_026_Retro_neon_arcade_with_raised_boot",
+      "title": "Retro neon arcade with raised boot",
+      "signal": "Signal_026 - Gravity Playground - Melodic Synthwave",
+      "signal_short": "SIGNAL 026",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_026/Retro_neon_arcade_with_raised_boot.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_026_Sapphire-eyed_pilot_in_a_sunlit_cockpit",
+      "title": "Sapphire eyed pilot in a sunlit cockpit",
+      "signal": "Signal_026 - Gravity Playground - Melodic Synthwave",
+      "signal_short": "SIGNAL 026",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_026/Sapphire-eyed_pilot_in_a_sunlit_cockpit.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_026_Sky-Dock_Wanderer_Above_the_Floating_Isles",
+      "title": "Sky Dock Wanderer Above the Floating Isles",
+      "signal": "Signal_026 - Gravity Playground - Melodic Synthwave",
+      "signal_short": "SIGNAL 026",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_026/Sky-Dock_Wanderer_Above_the_Floating_Isles.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_026_Twilight_Neon_Arcade_on_an_Orbital_Rooftop",
+      "title": "Twilight Neon Arcade on an Orbital Rooftop",
+      "signal": "Signal_026 - Gravity Playground - Melodic Synthwave",
+      "signal_short": "SIGNAL 026",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_026/Twilight_Neon_Arcade_on_an_Orbital_Rooftop.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_026_Wanderer_Above_the_Floating_Isles",
+      "title": "Wanderer Above the Floating Isles",
+      "signal": "Signal_026 - Gravity Playground - Melodic Synthwave",
+      "signal_short": "SIGNAL 026",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_026/Wanderer_Above_the_Floating_Isles.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_026_Zero-G_heroine_in_a_sunlit_orbital_playground",
+      "title": "Zero G heroine in a sunlit orbital playground",
+      "signal": "Signal_026 - Gravity Playground - Melodic Synthwave",
+      "signal_short": "SIGNAL 026",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_026/Zero-G_heroine_in_a_sunlit_orbital_playground.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_026_Zero-G_muse_above_floating_worlds",
+      "title": "Zero G muse above floating worlds",
+      "signal": "Signal_026 - Gravity Playground - Melodic Synthwave",
+      "signal_short": "SIGNAL 026",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_026/Zero-G_muse_above_floating_worlds.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_026_Zero-G_Stargirl_in_the_Orbital_Playground",
+      "title": "Zero G Stargirl in the Orbital Playground",
+      "signal": "Signal_026 - Gravity Playground - Melodic Synthwave",
+      "signal_short": "SIGNAL 026",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_026/Zero-G_Stargirl_in_the_Orbital_Playground.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_025_Rainlit_Guardian_of_Sunken_Ruins",
+      "title": "Rainlit Guardian of Sunken Ruins",
+      "signal": "Signal_025 - After Humanity - Darkwave",
+      "signal_short": "SIGNAL 025",
+      "group": "Main",
+      "image": "gallery/SIGNAL_025/Rainlit_Guardian_of_Sunken_Ruins.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_025_ChatGPT_Image_Dec_18_2026_06_59_44_PM",
+      "title": "SIGNAL 025 — Archive Study #02",
+      "signal": "Signal_025 - After Humanity - Darkwave",
+      "signal_short": "SIGNAL 025",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_025/ChatGPT_Image_Dec_18_2026_06_59_44_PM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_025_ChatGPT_Image_Dec_18_2026_07_23_01_PM",
+      "title": "SIGNAL 025 — Archive Study #03",
+      "signal": "Signal_025 - After Humanity - Darkwave",
+      "signal_short": "SIGNAL 025",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_025/ChatGPT_Image_Dec_18_2026_07_23_01_PM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_025_Chrome_Obelisk_Beneath_the_Eclipse",
+      "title": "Chrome Obelisk Beneath the Eclipse",
+      "signal": "Signal_025 - After Humanity - Darkwave",
+      "signal_short": "SIGNAL 025",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_025/Chrome_Obelisk_Beneath_the_Eclipse.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_025_Copper-Eyed_Woman_Under_a_Burning_Sun-2",
+      "title": "Copper Eyed Woman Under a Burning Sun 2",
+      "signal": "Signal_025 - After Humanity - Darkwave",
+      "signal_short": "SIGNAL 025",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_025/Copper-Eyed_Woman_Under_a_Burning_Sun-2.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_025_Cyber-Gothic_Cathedral_Muse",
+      "title": "Cyber Gothic Cathedral Muse",
+      "signal": "Signal_025 - After Humanity - Darkwave",
+      "signal_short": "SIGNAL 025",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_025/Cyber-Gothic_Cathedral_Muse.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_025_Cyberpunk_Warden_in_the_Ruined_Megastructure",
+      "title": "Cyberpunk Warden in the Ruined Megastructure",
+      "signal": "Signal_025 - After Humanity - Darkwave",
+      "signal_short": "SIGNAL 025",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_025/Cyberpunk_Warden_in_the_Ruined_Megastructure.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_025_Eclipsed_Planet_Glamour_on_the_Ziggurat",
+      "title": "Eclipsed Planet Glamour on the Ziggurat",
+      "signal": "Signal_025 - After Humanity - Darkwave",
+      "signal_short": "SIGNAL 025",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_025/Eclipsed_Planet_Glamour_on_the_Ziggurat.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_025_Neon_Rain_Over_Ruined_Cityscape",
+      "title": "Neon Rain Over Ruined Cityscape",
+      "signal": "Signal_025 - After Humanity - Darkwave",
+      "signal_short": "SIGNAL 025",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_025/Neon_Rain_Over_Ruined_Cityscape.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_025_Vermilion_Signal_Over_Silent_Spires",
+      "title": "Vermilion Signal Over Silent Spires",
+      "signal": "Signal_025 - After Humanity - Darkwave",
+      "signal_short": "SIGNAL 025",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_025/Vermilion_Signal_Over_Silent_Spires.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_025_Windblown_woman_retro_coupe_crimson_sun-1",
+      "title": "Windblown woman, retro coupe, crimson sun 1",
+      "signal": "Signal_025 - After Humanity - Darkwave",
+      "signal_short": "SIGNAL 025",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_025/Windblown_woman_retro_coupe_crimson_sun-1.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_024_Twilight_Lanterns_on_Flooded_Waters",
+      "title": "Twilight Lanterns on Flooded Waters",
+      "signal": "Signal_024 - Spirit Realm - Dreamwave",
+      "signal_short": "SIGNAL 024",
+      "group": "Main",
+      "image": "gallery/SIGNAL_024/Twilight_Lanterns_on_Flooded_Waters.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_024_Haloed_Wanderer_on_the_Glassy_Pier",
+      "title": "Haloed Wanderer on the Glassy Pier",
+      "signal": "Signal_024 - Spirit Realm - Dreamwave",
+      "signal_short": "SIGNAL 024",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_024/Haloed_Wanderer_on_the_Glassy_Pier.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_024_Hazel_gaze_amid_drifting_lanterns",
+      "title": "Hazel gaze amid drifting lanterns",
+      "signal": "Signal_024 - Spirit Realm - Dreamwave",
+      "signal_short": "SIGNAL 024",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_024/Hazel_gaze_amid_drifting_lanterns.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_024_Lantern-lit_spirit_spring",
+      "title": "Lantern lit spirit spring",
+      "signal": "Signal_024 - Spirit Realm - Dreamwave",
+      "signal_short": "SIGNAL 024",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_024/Lantern-lit_spirit_spring.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_024_Midnight_Rail_Ride_Over_Mirrored_Waters",
+      "title": "Midnight Rail Ride Over Mirrored Waters",
+      "signal": "Signal_024 - Spirit Realm - Dreamwave",
+      "signal_short": "SIGNAL 024",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_024/Midnight_Rail_Ride_Over_Mirrored_Waters.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_024_Midnight_Rain_Lanterns_and_Spirit-Light",
+      "title": "Midnight Rain, Lanterns, and Spirit Light",
+      "signal": "Signal_024 - Spirit Realm - Dreamwave",
+      "signal_short": "SIGNAL 024",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_024/Midnight_Rain_Lanterns_and_Spirit-Light.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_024_Moonlit_Sky-Bridge_and_Drifting_Lanterns",
+      "title": "Moonlit Sky Bridge and Drifting Lanterns",
+      "signal": "Signal_024 - Spirit Realm - Dreamwave",
+      "signal_short": "SIGNAL 024",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_024/Moonlit_Sky-Bridge_and_Drifting_Lanterns.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_024_Rainlit_Conservatory_and_Spirit_Moths",
+      "title": "Rainlit Conservatory and Spirit Moths",
+      "signal": "Signal_024 - Spirit Realm - Dreamwave",
+      "signal_short": "SIGNAL 024",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_024/Rainlit_Conservatory_and_Spirit_Moths.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_024_Twilight_Signal_Booth_Above_the_Clouds",
+      "title": "Twilight Signal Booth Above the Clouds",
+      "signal": "Signal_024 - Spirit Realm - Dreamwave",
+      "signal_short": "SIGNAL 024",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_024/Twilight_Signal_Booth_Above_the_Clouds.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Amber_Eyes_Above_the_Sky_Aqueducts",
+      "title": "Amber Eyes Above the Sky Aqueducts",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Main",
+      "image": "gallery/SIGNAL_023/Amber_Eyes_Above_the_Sky_Aqueducts.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Amethyst_Elf_in_a_Luxe_Penthouse",
+      "title": "Amethyst Elf in a Luxe Penthouse",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Amethyst_Elf_in_a_Luxe_Penthouse.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Azure_Flame_in_the_Neon_Lounge",
+      "title": "Azure Flame in the Neon Lounge",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Azure_Flame_in_the_Neon_Lounge.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Azure_Flame_in_the_Neon_Lounge1",
+      "title": "Azure Flame in the Neon Lounge1",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Azure_Flame_in_the_Neon_Lounge1.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Azure_Flame_in_the_Neon_Studio",
+      "title": "Azure Flame in the Neon Studio",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Azure_Flame_in_the_Neon_Studio.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Bioluminescent_Orchid_Conservatory_Muse",
+      "title": "Bioluminescent Orchid Conservatory Muse",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Bioluminescent_Orchid_Conservatory_Muse.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_ChatGPT_Image_Dec_2_2026_10_23_12_PM",
+      "title": "SIGNAL 023 — Archive Study #07",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/ChatGPT_Image_Dec_2_2026_10_23_12_PM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_ChatGPT_Image_Dec_2_2026_11_31_20_PM",
+      "title": "SIGNAL 023 — Archive Study #08",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/ChatGPT_Image_Dec_2_2026_11_31_20_PM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_ChatGPT_Image_Dec_2_2026_11_31_25_PM",
+      "title": "SIGNAL 023 — Archive Study #09",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/ChatGPT_Image_Dec_2_2026_11_31_25_PM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_ChatGPT_Image_Dec_2_2026_11_31_29_PM",
+      "title": "SIGNAL 023 — Archive Study #10",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/ChatGPT_Image_Dec_2_2026_11_31_29_PM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_ChatGPT_Image_Dec_2_2026_11_31_33_PM",
+      "title": "SIGNAL 023 — Archive Study #11",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/ChatGPT_Image_Dec_2_2026_11_31_33_PM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_ChatGPT_Image_Dec_2_2026_11_31_42_PM",
+      "title": "SIGNAL 023 — Archive Study #12",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/ChatGPT_Image_Dec_2_2026_11_31_42_PM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_ChatGPT_Image_Dec_2_2026_11_37_51_PM-1",
+      "title": "SIGNAL 023 — Archive Study #13",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/ChatGPT_Image_Dec_2_2026_11_37_51_PM-1.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_ChatGPT_Image_Dec_2_2026_11_37_53_PM-2",
+      "title": "SIGNAL 023 — Archive Study #14",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/ChatGPT_Image_Dec_2_2026_11_37_53_PM-2.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_ChatGPT_Image_Dec_2_2026_11_37_55_PM-3",
+      "title": "SIGNAL 023 — Archive Study #15",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/ChatGPT_Image_Dec_2_2026_11_37_55_PM-3.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_ChatGPT_Image_Dec_2_2026_11_37_57_PM-4",
+      "title": "SIGNAL 023 — Archive Study #16",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/ChatGPT_Image_Dec_2_2026_11_37_57_PM-4.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_ChatGPT_Image_Dec_2_2026_11_37_58_PM-5",
+      "title": "SIGNAL 023 — Archive Study #17",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/ChatGPT_Image_Dec_2_2026_11_37_58_PM-5.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_ChatGPT_Image_Dec_3_2026_03_01_48_PM-1",
+      "title": "SIGNAL 023 — Archive Study #18",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/ChatGPT_Image_Dec_3_2026_03_01_48_PM-1.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_ChatGPT_Image_Dec_3_2026_03_01_50_PM-2",
+      "title": "SIGNAL 023 — Archive Study #19",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/ChatGPT_Image_Dec_3_2026_03_01_50_PM-2.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_ChatGPT_Image_Dec_3_2026_03_01_53_PM-3",
+      "title": "SIGNAL 023 — Archive Study #20",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/ChatGPT_Image_Dec_3_2026_03_01_53_PM-3.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_ChatGPT_Image_Dec_3_2026_03_01_55_PM-4",
+      "title": "SIGNAL 023 — Archive Study #21",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/ChatGPT_Image_Dec_3_2026_03_01_55_PM-4.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_ChatGPT_Image_Dec_3_2026_07_14_29_PM",
+      "title": "SIGNAL 023 — Archive Study #22",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/ChatGPT_Image_Dec_3_2026_07_14_29_PM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_ChatGPT_Image_Dec_3_2026_07_14_33_PM",
+      "title": "SIGNAL 023 — Archive Study #23",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/ChatGPT_Image_Dec_3_2026_07_14_33_PM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_ChatGPT_Image_Dec_3_2026_07_14_35_PM",
+      "title": "SIGNAL 023 — Archive Study #24",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/ChatGPT_Image_Dec_3_2026_07_14_35_PM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_ChatGPT_Image_Dec_3_2026_07_14_39_PM",
+      "title": "SIGNAL 023 — Archive Study #25",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/ChatGPT_Image_Dec_3_2026_07_14_39_PM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_ChatGPT_Image_Dec_3_2026_07_14_42_PM",
+      "title": "SIGNAL 023 — Archive Study #26",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/ChatGPT_Image_Dec_3_2026_07_14_42_PM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Crimson_Elf_in_the_Penthouse_Glow",
+      "title": "Crimson Elf in the Penthouse Glow",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Crimson_Elf_in_the_Penthouse_Glow.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Crimson_Rose_Elf_in_a_Futuristic_Penthouse",
+      "title": "Crimson Rose Elf in a Futuristic Penthouse",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Crimson_Rose_Elf_in_a_Futuristic_Penthouse.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Cyber_Lounge_Elf_DJ_Portrait",
+      "title": "Cyber Lounge Elf DJ Portrait",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Cyber_Lounge_Elf_DJ_Portrait.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Cyberpunk_Demon_DJ_in_a_Neon_Lounge",
+      "title": "Cyberpunk Demon DJ in a Neon Lounge",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Cyberpunk_Demon_DJ_in_a_Neon_Lounge.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_edit-the-base-image-1_1",
+      "title": "edit the base image 1 (1)",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/edit-the-base-image-1_1.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_edit-the-base-image-1_2",
+      "title": "edit the base image 1 (2)",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/edit-the-base-image-1_2.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_edit-the-base-image-1",
+      "title": "edit the base image 1",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/edit-the-base-image-1.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_edit-the-base-image-2_1",
+      "title": "edit the base image 2 (1)",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/edit-the-base-image-2_1.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_edit-the-base-image-2_2",
+      "title": "edit the base image 2 (2)",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/edit-the-base-image-2_2.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_edit-the-base-image-2",
+      "title": "edit the base image 2",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/edit-the-base-image-2.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_edit-the-base-image-3",
+      "title": "edit the base image 3",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/edit-the-base-image-3.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_edit-the-base-image-4",
+      "title": "edit the base image 4",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/edit-the-base-image-4.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Elf_Princess_on_a_Giant_Orchid",
+      "title": "Elf Princess on a Giant Orchid",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Elf_Princess_on_a_Giant_Orchid.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Elven_Enchantment_in_Neon_Night",
+      "title": "Elven Enchantment in Neon Night",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Elven_Enchantment_in_Neon_Night.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Elven_Glamour_in_a_Moonlit_Lounge",
+      "title": "Elven Glamour in a Moonlit Lounge",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Elven_Glamour_in_a_Moonlit_Lounge.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Elven_Glamour_in_the_Nighttime_Penthouse",
+      "title": "Elven Glamour in the Nighttime Penthouse",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Elven_Glamour_in_the_Nighttime_Penthouse.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Emerald_Dreamer_in_the_Midnight_Penthouse",
+      "title": "Emerald Dreamer in the Midnight Penthouse",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Emerald_Dreamer_in_the_Midnight_Penthouse.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Emerald_Elf_by_the_Turquoise_Pool_-_Copy",
+      "title": "Emerald Elf by the Turquoise Pool Copy",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Emerald_Elf_by_the_Turquoise_Pool_-_Copy.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Emerald_Elf_by_the_Turquoise_Pool",
+      "title": "Emerald Elf by the Turquoise Pool",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Emerald_Elf_by_the_Turquoise_Pool.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Emerald_Elf_in_a_Starlit_Penthouse",
+      "title": "Emerald Elf in a Starlit Penthouse",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Emerald_Elf_in_a_Starlit_Penthouse.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Emerald_Elven_Reverie_Above_the_Neon_City",
+      "title": "Emerald Elven Reverie Above the Neon City",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Emerald_Elven_Reverie_Above_the_Neon_City.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Emerald_Moonlit_Elven_Bedroom",
+      "title": "Emerald Moonlit Elven Bedroom",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Emerald_Moonlit_Elven_Bedroom.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Emerald_Serpent_by_the_Paradise_Pool",
+      "title": "Emerald Serpent by the Paradise Pool",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Emerald_Serpent_by_the_Paradise_Pool.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Emerald_Siren_by_the_Turquoise_Pool_-_Copy",
+      "title": "Emerald Siren by the Turquoise Pool Copy",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Emerald_Siren_by_the_Turquoise_Pool_-_Copy.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Emerald_Siren_by_the_Turquoise_Pool",
+      "title": "Emerald Siren by the Turquoise Pool",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Emerald_Siren_by_the_Turquoise_Pool.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Glamorous_Elven_Queen_in_Midnight_Lace",
+      "title": "Glamorous Elven Queen in Midnight Lace",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Glamorous_Elven_Queen_in_Midnight_Lace.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Glamorous_Neon_Elf_in_Gothic_Lace",
+      "title": "Glamorous Neon Elf in Gothic Lace",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Glamorous_Neon_Elf_in_Gothic_Lace.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Goddess_of_Eden_in_Neon_Luxe",
+      "title": "Goddess of Eden in Neon Luxe",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Goddess_of_Eden_in_Neon_Luxe.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Golden_Elf_at_the_Futuristic_Resort",
+      "title": "Golden Elf at the Futuristic Resort",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Golden_Elf_at_the_Futuristic_Resort.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Golden_Elf_by_the_Infinity_Pool",
+      "title": "Golden Elf by the Infinity Pool",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Golden_Elf_by_the_Infinity_Pool.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Golden_Hour_Sky-Skimmer",
+      "title": "Golden Hour Sky Skimmer",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Golden_Hour_Sky-Skimmer.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Golden-Eyed_Elven_Luxe_in_Neon_Night",
+      "title": "Golden Eyed Elven Luxe in Neon Night",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Golden-Eyed_Elven_Luxe_in_Neon_Night.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_grok-image-7ecd0f62-62a7-4bfe-a4ab-fd5f215319c7",
+      "title": "SIGNAL 023 — Archive Study #59",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/grok-image-7ecd0f62-62a7-4bfe-a4ab-fd5f215319c7.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_grok-image-845ad84f-ed48-47e5-950d-b61de4494824",
+      "title": "SIGNAL 023 — Archive Study #60",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/grok-image-845ad84f-ed48-47e5-950d-b61de4494824.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Iridescent_Elf_Mermaid_by_the_Pool",
+      "title": "Iridescent Elf Mermaid by the Pool",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Iridescent_Elf_Mermaid_by_the_Pool.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Jade_Elf_Among_Blooming_Orchids",
+      "title": "Jade Elf Among Blooming Orchids",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Jade_Elf_Among_Blooming_Orchids.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Jade_Elven_Bloom_in_a_Golden_Conservatory",
+      "title": "Jade Elven Bloom in a Golden Conservatory",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Jade_Elven_Bloom_in_a_Golden_Conservatory.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Luxurious_Elven_Poolside_Reverie",
+      "title": "Luxurious Elven Poolside Reverie",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Luxurious_Elven_Poolside_Reverie.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Neon_Demon_DJ_in_a_Luxe_Future_Lounge",
+      "title": "Neon Demon DJ in a Luxe Future Lounge",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Neon_Demon_DJ_in_a_Luxe_Future_Lounge.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Neon_Devil_DJ_in_a_Velvet_Lounge",
+      "title": "Neon Devil DJ in a Velvet Lounge",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Neon_Devil_DJ_in_a_Velvet_Lounge.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Neon_Devil_DJ_Lounge_Diva",
+      "title": "Neon Devil DJ Lounge Diva",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Neon_Devil_DJ_Lounge_Diva.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Neon_DJ_Lounge_Muse",
+      "title": "Neon DJ Lounge Muse",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Neon_DJ_Lounge_Muse.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Neon_Eden_DJ_in_Gold_and_Cyan",
+      "title": "Neon Eden DJ in Gold and Cyan",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Neon_Eden_DJ_in_Gold_and_Cyan.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Neon_Elf_in_a_Futuristic_Lounge",
+      "title": "Neon Elf in a Futuristic Lounge",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Neon_Elf_in_a_Futuristic_Lounge.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Neon_Lounge_Alien_Songstress",
+      "title": "Neon Lounge Alien Songstress",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Neon_Lounge_Alien_Songstress.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Neon_Lounge_Elf_in_Sapphire_and_Magenta",
+      "title": "Neon Lounge Elf in Sapphire and Magenta",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Neon_Lounge_Elf_in_Sapphire_and_Magenta.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Neon_Sapphire_Elf_in_Burgundy_Elegance",
+      "title": "Neon Sapphire Elf in Burgundy Elegance",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Neon_Sapphire_Elf_in_Burgundy_Elegance.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Neon_Skyline_Elven_Music_Artist",
+      "title": "Neon Skyline Elven Music Artist",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Neon_Skyline_Elven_Music_Artist.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Neon_Velvet_Lounge_Muse",
+      "title": "Neon Velvet Lounge Muse",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Neon_Velvet_Lounge_Muse.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Opalescent_Mermaid_by_the_Turquoise_Pool_-_Copy",
+      "title": "Opalescent Mermaid by the Turquoise Pool Copy",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Opalescent_Mermaid_by_the_Turquoise_Pool_-_Copy.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Opalescent_Mermaid_by_the_Turquoise_Pool",
+      "title": "Opalescent Mermaid by the Turquoise Pool",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Opalescent_Mermaid_by_the_Turquoise_Pool.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Opalescent_Poolside_Elf_Reverie_-_Copy",
+      "title": "Opalescent Poolside Elf Reverie Copy",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Opalescent_Poolside_Elf_Reverie_-_Copy.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Opalescent_Poolside_Elf_Reverie",
+      "title": "Opalescent Poolside Elf Reverie",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Opalescent_Poolside_Elf_Reverie.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Overhead_Mermaid_Goddess_by_the_Pool_-_Copy",
+      "title": "Overhead Mermaid Goddess by the Pool Copy",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Overhead_Mermaid_Goddess_by_the_Pool_-_Copy.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Overhead_Mermaid_Goddess_by_the_Pool",
+      "title": "Overhead Mermaid Goddess by the Pool",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Overhead_Mermaid_Goddess_by_the_Pool.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Pearlescent_Elf_in_a_Futuristic_Penthouse",
+      "title": "Pearlescent Elf in a Futuristic Penthouse",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Pearlescent_Elf_in_a_Futuristic_Penthouse.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Pearlescent_Sarong_by_the_Infinity_Pool",
+      "title": "Pearlescent Sarong by the Infinity Pool",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Pearlescent_Sarong_by_the_Infinity_Pool.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Sapphire-eyed_diver_in_a_floating_sanctuary",
+      "title": "Sapphire eyed diver in a floating sanctuary",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Sapphire-eyed_diver_in_a_floating_sanctuary.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Sunlit_Elven_Reverie_by_the_Pool_-_Copy",
+      "title": "Sunlit Elven Reverie by the Pool Copy",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Sunlit_Elven_Reverie_by_the_Pool_-_Copy.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Sunlit_Elven_Reverie_by_the_Pool",
+      "title": "Sunlit Elven Reverie by the Pool",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Sunlit_Elven_Reverie_by_the_Pool.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Sunlit_Sea-Elf_by_the_Pool_-_Copy",
+      "title": "Sunlit Sea Elf by the Pool Copy",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Sunlit_Sea-Elf_by_the_Pool_-_Copy.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Sunlit_Sea-Elf_by_the_Pool",
+      "title": "Sunlit Sea Elf by the Pool",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Sunlit_Sea-Elf_by_the_Pool.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_The_Azure_Flame_in_Neon_Studio",
+      "title": "The Azure Flame in Neon Studio",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/The_Azure_Flame_in_Neon_Studio.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Twilight_Android_in_the_Rain_Conservatory",
+      "title": "Twilight Android in the Rain Conservatory",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Twilight_Android_in_the_Rain_Conservatory.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_Violet_Siren_in_the_Sapphire_Lounge",
+      "title": "Violet Siren in the Sapphire Lounge",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/Violet_Siren_in_the_Sapphire_Lounge.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_workspaceartifactsimagine_images89a511ad-a7bf-44b4-a9d9-40a48162-2",
+      "title": "workspaceartifactsimagine images89a511ad a7bf 44b4 a9d9 40a48162 2",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/workspaceartifactsimagine_images89a511ad-a7bf-44b4-a9d9-40a48162-2.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_023_workspaceartifactsimagine_imagesa5cdb434-101d-4ed5-8628-8307fd56-2",
+      "title": "workspaceartifactsimagine imagesa5cdb434 101d 4ed5 8628 8307fd56 2",
+      "signal": "Signal_023 - Digital Eden - DnB",
+      "signal_short": "SIGNAL 023",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_023/workspaceartifactsimagine_imagesa5cdb434-101d-4ed5-8628-8307fd56-2.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Cybernetic_Wanderer_Beneath_Alien_Arches",
+      "title": "Cybernetic Wanderer Beneath Alien Arches",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Main",
+      "image": "gallery/SIGNAL_022/Cybernetic_Wanderer_Beneath_Alien_Arches.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Alien_Princess_Above_an_Icy_Planet",
+      "title": "Alien Princess Above an Icy Planet",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Alien_Princess_Above_an_Icy_Planet.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Amethyst_Elf_in_a_Crystal_Ocean_Lounge",
+      "title": "Amethyst Elf in a Crystal Ocean Lounge",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Amethyst_Elf_in_a_Crystal_Ocean_Lounge.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Archive_of_Falling_Horizons",
+      "title": "Archive of Falling Horizons",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Archive_of_Falling_Horizons.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Beyond_the_Hollow_Gravity_Ring",
+      "title": "Beyond the Hollow Gravity Ring",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Beyond_the_Hollow_Gravity_Ring.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Burgundy_Velvet_Moonlit_Lounge",
+      "title": "Burgundy Velvet Moonlit Lounge",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Burgundy_Velvet_Moonlit_Lounge.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Choir_of_the_Inverted_Suns",
+      "title": "Choir of the Inverted Suns",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Choir_of_the_Inverted_Suns.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Crimson-Haired_Elf_in_Moonlit_Luxury",
+      "title": "Crimson Haired Elf in Moonlit Luxury",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Crimson-Haired_Elf_in_Moonlit_Luxury.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Crystalline_Observatory_Squat_Pose",
+      "title": "Crystalline Observatory Squat Pose",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Crystalline_Observatory_Squat_Pose.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Cyan_Chamber_Elven_Heroine_Squat",
+      "title": "Cyan Chamber Elven Heroine Squat",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Cyan_Chamber_Elven_Heroine_Squat.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Cybernetic_Muse_Among_Cosmic_Arches",
+      "title": "Cybernetic Muse Among Cosmic Arches",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Cybernetic_Muse_Among_Cosmic_Arches.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Cybernetic_Muse_in_Alien_Arches",
+      "title": "Cybernetic Muse in Alien Arches",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Cybernetic_Muse_in_Alien_Arches.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Elven_Cryo-Sanctuary_Guardian",
+      "title": "Elven Cryo Sanctuary Guardian",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Elven_Cryo-Sanctuary_Guardian.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Elven_Guardian_of_the_Crystal_Sanctum",
+      "title": "Elven Guardian of the Crystal Sanctum",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Elven_Guardian_of_the_Crystal_Sanctum.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Elven_Stargazer_Above_the_Frozen_Station",
+      "title": "Elven Stargazer Above the Frozen Station",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Elven_Stargazer_Above_the_Frozen_Station.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Enchanted_Elven_Crystal_Hall_Portrait",
+      "title": "Enchanted Elven Crystal Hall Portrait",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Enchanted_Elven_Crystal_Hall_Portrait.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Enchanted_Elven_Sanctuary_Portrait",
+      "title": "Enchanted Elven Sanctuary Portrait",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Enchanted_Elven_Sanctuary_Portrait.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_ethereal-elf-girl-1_1",
+      "title": "ethereal elf girl 1 (1)",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/ethereal-elf-girl-1_1.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_ethereal-elf-girl-1",
+      "title": "ethereal elf girl 1",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/ethereal-elf-girl-1.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_ethereal-elf-girl-2",
+      "title": "ethereal elf girl 2",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/ethereal-elf-girl-2.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_ethereal-elf-girl",
+      "title": "ethereal elf girl",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/ethereal-elf-girl.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Frostbound_Elf_on_the_Observation_Deck",
+      "title": "Frostbound Elf on the Observation Deck",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Frostbound_Elf_on_the_Observation_Deck.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Frostbound_Observation_Deck_Elf",
+      "title": "Frostbound Observation Deck Elf",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Frostbound_Observation_Deck_Elf.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Futuristic_Elf_at_the_Ice_Observatory",
+      "title": "Futuristic Elf at the Ice Observatory",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Futuristic_Elf_at_the_Ice_Observatory.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Glamorous_Elf_in_an_Icy_Cathedral",
+      "title": "Glamorous Elf in an Icy Cathedral",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Glamorous_Elf_in_an_Icy_Cathedral.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_grok-image-481d686e-d8f2-4e36-89a1-b1dfc5fbd730",
+      "title": "SIGNAL 022 — Archive Study #26",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/grok-image-481d686e-d8f2-4e36-89a1-b1dfc5fbd730.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_image_1",
+      "title": "image (1)",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/image_1.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_image",
+      "title": "image",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/image.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_image2",
+      "title": "image2",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/image2.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Lavender_Elf_in_an_Underwater_Crystal_Observatory",
+      "title": "Lavender Elf in an Underwater Crystal Observatory",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Lavender_Elf_in_an_Underwater_Crystal_Observatory.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Lavender_Elf_in_the_Crystal_Observatory",
+      "title": "Lavender Elf in the Crystal Observatory",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Lavender_Elf_in_the_Crystal_Observatory.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Luminous_Elven_Heiress_in_the_Crystal_Sanctuary",
+      "title": "Luminous Elven Heiress in the Crystal Sanctuary",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Luminous_Elven_Heiress_in_the_Crystal_Sanctuary.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Moonlit_Crimson_Elf_on_Velvet_Chaise",
+      "title": "Moonlit Crimson Elf on Velvet Chaise",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Moonlit_Crimson_Elf_on_Velvet_Chaise.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Moonlit_Elven_Elegance_on_Velvet",
+      "title": "Moonlit Elven Elegance on Velvet",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Moonlit_Elven_Elegance_on_Velvet.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Obsidian_Elf_in_the_Crystal_Chamber",
+      "title": "Obsidian Elf in the Crystal Chamber",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Obsidian_Elf_in_the_Crystal_Chamber.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Obsidian_Elf_in_the_Crystal_Temple",
+      "title": "Obsidian Elf in the Crystal Temple",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Obsidian_Elf_in_the_Crystal_Temple.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Silver_Elf_in_a_Neon_Observatory",
+      "title": "Silver Elf in a Neon Observatory",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Silver_Elf_in_a_Neon_Observatory.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Turquoise_Ice_Temple_Elf_Diva",
+      "title": "Turquoise Ice Temple Elf Diva",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Turquoise_Ice_Temple_Elf_Diva.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Twilight_Hangar_Alien_Rover_Portrait",
+      "title": "Twilight Hangar Alien Rover Portrait",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Twilight_Hangar_Alien_Rover_Portrait.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Violet_Stargazer_in_Red_and_Denim",
+      "title": "Violet Stargazer in Red and Denim",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Violet_Stargazer_in_Red_and_Denim.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_Violet-Eyed_Navigator_of_the_Deep",
+      "title": "Violet Eyed Navigator of the Deep",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/Violet-Eyed_Navigator_of_the_Deep.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_022_White-Haired_Watcher_of_Alien_Arches",
+      "title": "White Haired Watcher of Alien Arches",
+      "signal": "Signal_022 - Cryosphere - Ambient Spacewave",
+      "signal_short": "SIGNAL 022",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_022/White-Haired_Watcher_of_Alien_Arches.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Chiba_Synthwave_Neon_Nights",
+      "title": "Chiba Synthwave Neon Nights",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Main",
+      "image": "gallery/SIGNAL_021/Chiba_Synthwave_Neon_Nights.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Amber_Glow_in_the_Engine_Room",
+      "title": "Amber Glow in the Engine Room",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Amber_Glow_in_the_Engine_Room.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Art_Deco_Aviator_Over_Neon_City",
+      "title": "Art Deco Aviator Over Neon City",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Art_Deco_Aviator_Over_Neon_City.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Art_Deco_Skyward_Cityscape",
+      "title": "Art Deco Skyward Cityscape",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Art_Deco_Skyward_Cityscape.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Art_Deco_Starlet_Above_the_Cosmic_City",
+      "title": "Art Deco Starlet Above the Cosmic City",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Art_Deco_Starlet_Above_the_Cosmic_City.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Astral_Mechanist_Beneath_the_Golden_Orrery",
+      "title": "Astral Mechanist Beneath the Golden Orrery",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Astral_Mechanist_Beneath_the_Golden_Orrery.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Astral_Mechanist_Beneath_the_Orrery",
+      "title": "Astral Mechanist Beneath the Orrery",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Astral_Mechanist_Beneath_the_Orrery.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Astral_Mechanist_in_the_Golden_Observatory",
+      "title": "Astral Mechanist in the Golden Observatory",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Astral_Mechanist_in_the_Golden_Observatory.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Astral_Mechanist_Under_a_Golden_Sun",
+      "title": "Astral Mechanist Under a Golden Sun",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Astral_Mechanist_Under_a_Golden_Sun.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_ChatGPT_Image_Dec_16_2026_11_45_00_AM",
+      "title": "SIGNAL 021 — Archive Study #10",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/ChatGPT_Image_Dec_16_2026_11_45_00_AM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_ChatGPT_Image_Dec_16_2026_11_45_11_AM",
+      "title": "SIGNAL 021 — Archive Study #11",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/ChatGPT_Image_Dec_16_2026_11_45_11_AM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_ChatGPT_Image_Nov_30_2026_04_23_35_PM",
+      "title": "SIGNAL 021 — Archive Study #12",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/ChatGPT_Image_Nov_30_2026_04_23_35_PM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_ChatGPT_Image_Nov_30_2026_04_23_41_PM",
+      "title": "SIGNAL 021 — Archive Study #13",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/ChatGPT_Image_Nov_30_2026_04_23_41_PM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_ChatGPT_Image_Nov_30_2026_04_23_45_PM",
+      "title": "SIGNAL 021 — Archive Study #14",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/ChatGPT_Image_Nov_30_2026_04_23_45_PM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_ChatGPT_Image_Nov_30_2026_09_00_12_PM",
+      "title": "SIGNAL 021 — Archive Study #15",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/ChatGPT_Image_Nov_30_2026_09_00_12_PM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_ChatGPT_Image_Nov_30_2026_09_00_16_PM",
+      "title": "SIGNAL 021 — Archive Study #16",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/ChatGPT_Image_Nov_30_2026_09_00_16_PM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_ChatGPT_Image_Nov_30_2026_09_00_19_PM",
+      "title": "SIGNAL 021 — Archive Study #17",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/ChatGPT_Image_Nov_30_2026_09_00_19_PM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_ChatGPT_Image_Nov_30_2026_09_03_57_PM",
+      "title": "SIGNAL 021 — Archive Study #18",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/ChatGPT_Image_Nov_30_2026_09_03_57_PM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_ChatGPT_Image_Nov_30_2026_09_04_42_PM",
+      "title": "SIGNAL 021 — Archive Study #19",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/ChatGPT_Image_Nov_30_2026_09_04_42_PM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_ChatGPT_Image_Nov_30_2026_09_06_03_PM",
+      "title": "SIGNAL 021 — Archive Study #20",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/ChatGPT_Image_Nov_30_2026_09_06_03_PM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_ChatGPT_Image_Nov_30_2026_09_06_42_PM",
+      "title": "SIGNAL 021 — Archive Study #21",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/ChatGPT_Image_Nov_30_2026_09_06_42_PM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Clockwork_Cathedral_Glamour",
+      "title": "Clockwork Cathedral Glamour",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Clockwork_Cathedral_Glamour.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Clockwork_Cathedral_Power_Pose",
+      "title": "Clockwork Cathedral Power Pose",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Clockwork_Cathedral_Power_Pose.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Clockwork_Elegance_in_Golden_Light",
+      "title": "Clockwork Elegance in Golden Light",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Clockwork_Elegance_in_Golden_Light.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Clockwork_Keeper_in_Ivory_Elegance",
+      "title": "Clockwork Keeper in Ivory Elegance",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Clockwork_Keeper_in_Ivory_Elegance.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Clockwork_Siren_in_Golden_Light",
+      "title": "Clockwork Siren in Golden Light",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Clockwork_Siren_in_Golden_Light.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Clockwork_Tower_s_Glamorous_Guardian",
+      "title": "Clockwork Tower’s Glamorous Guardian",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Clockwork_Tower_s_Glamorous_Guardian.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Crimson_Belle_in_the_Golden_Cockpit",
+      "title": "Crimson Belle in the Golden Cockpit",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Crimson_Belle_in_the_Golden_Cockpit.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Crimson_Hair_on_the_Airship_Bridge",
+      "title": "Crimson Hair on the Airship Bridge",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Crimson_Hair_on_the_Airship_Bridge.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Crimson_Signal_in_the_Twilight_Salon",
+      "title": "Crimson Signal in the Twilight Salon",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Crimson_Signal_in_the_Twilight_Salon.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Crimson-Haired_Airship_Lounge_Siren",
+      "title": "Crimson Haired Airship Lounge Siren",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Crimson-Haired_Airship_Lounge_Siren.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Crimson-Haired_Steampunk_Airship_Lounge_Diva",
+      "title": "Crimson Haired Steampunk Airship Lounge Diva",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Crimson-Haired_Steampunk_Airship_Lounge_Diva.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Dreamy_City-Pop_Sunset_Journey",
+      "title": "Dreamy City Pop Sunset Journey",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Dreamy_City-Pop_Sunset_Journey.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Emerald_Velvet_on_a_Grand_Piano",
+      "title": "Emerald Velvet on a Grand Piano",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Emerald_Velvet_on_a_Grand_Piano.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Emerald_Velvet_on_the_Grand_Piano",
+      "title": "Emerald Velvet on the Grand Piano",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Emerald_Velvet_on_the_Grand_Piano.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Gilded_Clocktower_Elegance",
+      "title": "Gilded Clocktower Elegance",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Gilded_Clocktower_Elegance.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Gilded_Virtuoso_on_the_Grand_Piano",
+      "title": "Gilded Virtuoso on the Grand Piano",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Gilded_Virtuoso_on_the_Grand_Piano.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Keeper_of_Hours_in_the_Clocktower",
+      "title": "Keeper of Hours in the Clocktower",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Keeper_of_Hours_in_the_Clocktower.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Neon_Megacity_Wanderer",
+      "title": "Neon Megacity Wanderer",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Neon_Megacity_Wanderer.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Neon_Sunset_Space_Heroine",
+      "title": "Neon Sunset Space Heroine",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Neon_Sunset_Space_Heroine.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Porcelain_Automaton_in_a_Sunlit_Atelier",
+      "title": "Porcelain Automaton in a Sunlit Atelier",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Porcelain_Automaton_in_a_Sunlit_Atelier.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Retro-Futurist_Pilot_at_Sunset",
+      "title": "Retro Futurist Pilot at Sunset",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Retro-Futurist_Pilot_at_Sunset.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Retro-Futuristic_Cityscape_and_Cosmic_Explorer",
+      "title": "Retro Futuristic Cityscape and Cosmic Explorer",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Retro-Futuristic_Cityscape_and_Cosmic_Explorer.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Steampunk_Atelier_Android_Muse",
+      "title": "Steampunk Atelier Android Muse",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Steampunk_Atelier_Android_Muse.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Steampunk_Clockwork_Siren",
+      "title": "Steampunk Clockwork Siren",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Steampunk_Clockwork_Siren.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Steampunk_Turbine_Room_Siren",
+      "title": "Steampunk Turbine Room Siren",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Steampunk_Turbine_Room_Siren.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Synthwave_Muse_in_Motion",
+      "title": "Synthwave Muse in Motion",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Synthwave_Muse_in_Motion.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_021_Violet_Sunset_Over_the_Sky_City",
+      "title": "Violet Sunset Over the Sky City",
+      "signal": "Signal_021 - Clockwork - Synthwave",
+      "signal_short": "SIGNAL 021",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_021/Violet_Sunset_Over_the_Sky_City.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_Crimson_Alien_Mechanic_Under_Neon_Lights",
+      "title": "Crimson Alien Mechanic Under Neon Lights",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Main",
+      "image": "gallery/SIGNAL_020/Crimson_Alien_Mechanic_Under_Neon_Lights.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_Lavender_Alien_Stargazer_on_a_Hypercar",
+      "title": "Lavender Alien Stargazer on a Hypercar",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Main",
+      "image": "gallery/SIGNAL_020/Lavender_Alien_Stargazer_on_a_Hypercar.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_Neon_Arcade_Alien_Gamer",
+      "title": "Neon Arcade Alien Gamer",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Main",
+      "image": "gallery/SIGNAL_020/Neon_Arcade_Alien_Gamer.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_Neon_Gravity_Playground_Muse",
+      "title": "Neon Gravity Playground Muse",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Main",
+      "image": "gallery/SIGNAL_020/Neon_Gravity_Playground_Muse.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_Platinum_Rogue_in_the_Mech_Hangar",
+      "title": "Platinum Rogue in the Mech Hangar",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Main",
+      "image": "gallery/SIGNAL_020/Platinum_Rogue_in_the_Mech_Hangar.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_Sunset_Neon_Elven_Biker",
+      "title": "Sunset Neon Elven Biker",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Main",
+      "image": "gallery/SIGNAL_020/Sunset_Neon_Elven_Biker.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_Alien_Guardian_Over_a_Twilight_Seascape",
+      "title": "Alien Guardian Over a Twilight Seascape",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_020/Alien_Guardian_Over_a_Twilight_Seascape.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_Alien_Mechanic_Beneath_the_Hood",
+      "title": "Alien Mechanic Beneath the Hood",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_020/Alien_Mechanic_Beneath_the_Hood.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_Burgundy_Heroine_in_the_Mech_Hangar",
+      "title": "Burgundy Heroine in the Mech Hangar",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_020/Burgundy_Heroine_in_the_Mech_Hangar.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_ChatGPT_Image_Nov_26_2026_01_57_33_AM",
+      "title": "SIGNAL 020 — Archive Study #10",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_020/ChatGPT_Image_Nov_26_2026_01_57_33_AM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_ChatGPT_Image_Nov_26_2026_01_57_37_AM",
+      "title": "SIGNAL 020 — Archive Study #11",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_020/ChatGPT_Image_Nov_26_2026_01_57_37_AM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_ChatGPT_Image_Nov_26_2026_09_39_28_PM",
+      "title": "SIGNAL 020 — Archive Study #12",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_020/ChatGPT_Image_Nov_26_2026_09_39_28_PM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_Cyberpunk_Hangar__Platinum_Rogue_and_Mecha_Titan",
+      "title": "Cyberpunk Hangar Platinum Rogue and Mecha Titan",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_020/Cyberpunk_Hangar__Platinum_Rogue_and_Mecha_Titan.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_download",
+      "title": "SIGNAL 020 — Archive Study #14",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_020/download.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_Electric_Rebel_in_the_Gravity_Playground",
+      "title": "Electric Rebel in the Gravity Playground",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_020/Electric_Rebel_in_the_Gravity_Playground.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_Neon_Alien_Skatepark_Reverie",
+      "title": "Neon Alien Skatepark Reverie",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_020/Neon_Alien_Skatepark_Reverie.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_Neon_Arcade_Alien_Glamour",
+      "title": "Neon Arcade Alien Glamour",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_020/Neon_Arcade_Alien_Glamour.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_Neon_Arcade_Star_Player",
+      "title": "Neon Arcade Star Player",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_020/Neon_Arcade_Star_Player.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_Neon_Circuit_Elf_overlooking_Cyberpunk_Raceways",
+      "title": "Neon Circuit Elf overlooking Cyberpunk Raceways",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_020/Neon_Circuit_Elf_overlooking_Cyberpunk_Raceways.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_Neon_City_Grand_Race_Diva",
+      "title": "Neon City Grand Race Diva",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_020/Neon_City_Grand_Race_Diva.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_Neon_Elf_at_the_Checkered_Start",
+      "title": "Neon Elf at the Checkered Start",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_020/Neon_Elf_at_the_Checkered_Start.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_Neon_Garage_Elf_Mechanic",
+      "title": "Neon Garage Elf Mechanic",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_020/Neon_Garage_Elf_Mechanic.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_Neon_Garage_Engine_Encounter",
+      "title": "Neon Garage Engine Encounter",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_020/Neon_Garage_Engine_Encounter.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_Neon_Garage_Engine_Muse",
+      "title": "Neon Garage Engine Muse",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_020/Neon_Garage_Engine_Muse.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_Neon_Orchid_Hover_Race",
+      "title": "Neon Orchid Hover Race",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_020/Neon_Orchid_Hover_Race.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_Neon_Orchid_Over_the_Futuristic_Racetrack",
+      "title": "Neon Orchid Over the Futuristic Racetrack",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_020/Neon_Orchid_Over_the_Futuristic_Racetrack.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_Neon_Orchid_Over_the_Twilight_Racetrack",
+      "title": "Neon Orchid Over the Twilight Racetrack",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_020/Neon_Orchid_Over_the_Twilight_Racetrack.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_Neon_Orchid_Overlooking_the_Cyber_City-1",
+      "title": "Neon Orchid Overlooking the Cyber City 1",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_020/Neon_Orchid_Overlooking_the_Cyber_City-1.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_Neon_Orchid_Overlooking_the_Skyway_Race",
+      "title": "Neon Orchid Overlooking the Skyway Race",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_020/Neon_Orchid_Overlooking_the_Skyway_Race.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_Neon_Orchid_Raceway_Overlook-2",
+      "title": "Neon Orchid Raceway Overlook 2",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_020/Neon_Orchid_Raceway_Overlook-2.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_Neon_Racetrack_Siren",
+      "title": "Neon Racetrack Siren",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_020/Neon_Racetrack_Siren.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_Platinum_Pilot_in_the_Mech_Hangar",
+      "title": "Platinum Pilot in the Mech Hangar",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_020/Platinum_Pilot_in_the_Mech_Hangar.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_Titan_s_Shadow_in_the_Mech_Hangar",
+      "title": "Titan’s Shadow in the Mech Hangar",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_020/Titan_s_Shadow_in_the_Mech_Hangar.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_020_Winter_Glamour_Before_the_Misty_Mech",
+      "title": "Winter Glamour Before the Misty Mech",
+      "signal": "Signal_020 - Alien Paradise",
+      "signal_short": "SIGNAL 020",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_020/Winter_Glamour_Before_the_Misty_Mech.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_019_ChatGPT_Image_Nov_28_2026_12_44_11_AM",
+      "title": "SIGNAL 019 — Archive Study #01",
+      "signal": "Signal_019 - Angelic",
+      "signal_short": "SIGNAL 019",
+      "group": "Main",
+      "image": "gallery/SIGNAL_019/ChatGPT_Image_Nov_28_2026_12_44_11_AM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_019_ChatGPT_Image_Nov_28_2026_12_53_21_AM",
+      "title": "SIGNAL 019 — Archive Study #02",
+      "signal": "Signal_019 - Angelic",
+      "signal_short": "SIGNAL 019",
+      "group": "Main",
+      "image": "gallery/SIGNAL_019/ChatGPT_Image_Nov_28_2026_12_53_21_AM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_019_grok-image-e0831954-ca38-4038-87f8-dd95baf8a04c",
+      "title": "SIGNAL 019 — Archive Study #03",
+      "signal": "Signal_019 - Angelic",
+      "signal_short": "SIGNAL 019",
+      "group": "Main",
+      "image": "gallery/SIGNAL_019/grok-image-e0831954-ca38-4038-87f8-dd95baf8a04c.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_019_Moonlit_Angel_Beneath_the_Silver_Moon",
+      "title": "Moonlit Angel Beneath the Silver Moon",
+      "signal": "Signal_019 - Angelic",
+      "signal_short": "SIGNAL 019",
+      "group": "Main",
+      "image": "gallery/SIGNAL_019/Moonlit_Angel_Beneath_the_Silver_Moon.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_019_Moonlit_Cathedral_Angel_Reclining",
+      "title": "Moonlit Cathedral Angel Reclining",
+      "signal": "Signal_019 - Angelic",
+      "signal_short": "SIGNAL 019",
+      "group": "Main",
+      "image": "gallery/SIGNAL_019/Moonlit_Cathedral_Angel_Reclining.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_019_Rose-Quartz_Angel_on_a_Chaise",
+      "title": "Rose Quartz Angel on a Chaise",
+      "signal": "Signal_019 - Angelic",
+      "signal_short": "SIGNAL 019",
+      "group": "Main",
+      "image": "gallery/SIGNAL_019/Rose-Quartz_Angel_on_a_Chaise.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_019_0c108090-5746-4003-b28a-476d00f7372d",
+      "title": "0c108090 5746 4003 b28a 476d00f7372d",
+      "signal": "Signal_019 - Angelic",
+      "signal_short": "SIGNAL 019",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_019/0c108090-5746-4003-b28a-476d00f7372d.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_019_7a0e157c-4425-4065-9c81-1eb954bc658c",
+      "title": "7a0e157c 4425 4065 9c81 1eb954bc658c",
+      "signal": "Signal_019 - Angelic",
+      "signal_short": "SIGNAL 019",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_019/7a0e157c-4425-4065-9c81-1eb954bc658c.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_019_Celestial_Angel_Beneath_the_Moon",
+      "title": "Celestial Angel Beneath the Moon",
+      "signal": "Signal_019 - Angelic",
+      "signal_short": "SIGNAL 019",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_019/Celestial_Angel_Beneath_the_Moon.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_019_Celestial_Angel_in_the_Moonlit_Cathedral",
+      "title": "Celestial Angel in the Moonlit Cathedral",
+      "signal": "Signal_019 - Angelic",
+      "signal_short": "SIGNAL 019",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_019/Celestial_Angel_in_the_Moonlit_Cathedral.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_019_Celestial_Angel_in_the_Moonlit_Pavilion",
+      "title": "Celestial Angel in the Moonlit Pavilion",
+      "signal": "Signal_019 - Angelic",
+      "signal_short": "SIGNAL 019",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_019/Celestial_Angel_in_the_Moonlit_Pavilion.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_019_ChatGPT_Image_Nov_25_2026_11_05_21_PM",
+      "title": "SIGNAL 019 — Archive Study #12",
+      "signal": "Signal_019 - Angelic",
+      "signal_short": "SIGNAL 019",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_019/ChatGPT_Image_Nov_25_2026_11_05_21_PM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_019_ChatGPT_Image_Nov_25_2026_11_05_24_PM",
+      "title": "SIGNAL 019 — Archive Study #13",
+      "signal": "Signal_019 - Angelic",
+      "signal_short": "SIGNAL 019",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_019/ChatGPT_Image_Nov_25_2026_11_05_24_PM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_019_ChatGPT_Image_Nov_26_2026_12_10_38_AM",
+      "title": "SIGNAL 019 — Archive Study #14",
+      "signal": "Signal_019 - Angelic",
+      "signal_short": "SIGNAL 019",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_019/ChatGPT_Image_Nov_26_2026_12_10_38_AM.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_019_Crimson_Fallen_Angel_on_Magic_Sigils",
+      "title": "Crimson Fallen Angel on Magic Sigils",
+      "signal": "Signal_019 - Angelic",
+      "signal_short": "SIGNAL 019",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_019/Crimson_Fallen_Angel_on_Magic_Sigils.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_019_Crimson_Halo_Fallen_Angel",
+      "title": "Crimson Halo Fallen Angel",
+      "signal": "Signal_019 - Angelic",
+      "signal_short": "SIGNAL 019",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_019/Crimson_Halo_Fallen_Angel.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_019_Crimson_Moonlit_Winged_Temptress",
+      "title": "Crimson Moonlit Winged Temptress",
+      "signal": "Signal_019 - Angelic",
+      "signal_short": "SIGNAL 019",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_019/Crimson_Moonlit_Winged_Temptress.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_019_d5964c90-746d-42db-b300-ebc2dbfc1df4",
+      "title": "d5964c90 746d 42db b300 ebc2dbfc1df4",
+      "signal": "Signal_019 - Angelic",
+      "signal_short": "SIGNAL 019",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_019/d5964c90-746d-42db-b300-ebc2dbfc1df4.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_019_Dark_Angel_Kneeling_Before_the_Crimson_Moon",
+      "title": "Dark Angel Kneeling Before the Crimson Moon",
+      "signal": "Signal_019 - Angelic",
+      "signal_short": "SIGNAL 019",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_019/Dark_Angel_Kneeling_Before_the_Crimson_Moon.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_019_df85331f-c75c-488c-8d69-d698c9cd9262",
+      "title": "df85331f c75c 488c 8d69 d698c9cd9262",
+      "signal": "Signal_019 - Angelic",
+      "signal_short": "SIGNAL 019",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_019/df85331f-c75c-488c-8d69-d698c9cd9262.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_019_download",
+      "title": "SIGNAL 019 — Archive Study #21",
+      "signal": "Signal_019 - Angelic",
+      "signal_short": "SIGNAL 019",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_019/download.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_019_Moonlit_Celestial_Angel_in_the_Observatory",
+      "title": "Moonlit Celestial Angel in the Observatory",
+      "signal": "Signal_019 - Angelic",
+      "signal_short": "SIGNAL 019",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_019/Moonlit_Celestial_Angel_in_the_Observatory.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_019_Moonlit_Dark_Angel_on_the_Balcony",
+      "title": "Moonlit Dark Angel on the Balcony",
+      "signal": "Signal_019 - Angelic",
+      "signal_short": "SIGNAL 019",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_019/Moonlit_Dark_Angel_on_the_Balcony.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_019_Moonlit_Fallen_Star_Angel",
+      "title": "Moonlit Fallen Star Angel",
+      "signal": "Signal_019 - Angelic",
+      "signal_short": "SIGNAL 019",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_019/Moonlit_Fallen_Star_Angel.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_019_Moonlit_Fallen_Star_Angel1",
+      "title": "Moonlit Fallen Star Angel1",
+      "signal": "Signal_019 - Angelic",
+      "signal_short": "SIGNAL 019",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_019/Moonlit_Fallen_Star_Angel1.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_019_Moonlit_Lavender_Angel_on_Satin",
+      "title": "Moonlit Lavender Angel on Satin",
+      "signal": "Signal_019 - Angelic",
+      "signal_short": "SIGNAL 019",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_019/Moonlit_Lavender_Angel_on_Satin.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_019_Radiant_Angel_in_a_Moonlit_Cathedral",
+      "title": "Radiant Angel in a Moonlit Cathedral",
+      "signal": "Signal_019 - Angelic",
+      "signal_short": "SIGNAL 019",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_019/Radiant_Angel_in_a_Moonlit_Cathedral.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_018_Biopunk_Muse_in_the_Heartwood_Array",
+      "title": "Biopunk Muse in the Heartwood Array",
+      "signal": "Signal_018 - Biopunk",
+      "signal_short": "SIGNAL 018",
+      "group": "Main",
+      "image": "gallery/SIGNAL_018/Biopunk_Muse_in_the_Heartwood_Array.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_018_Emerald_Siren_of_the_Biopunk_Sanctuary",
+      "title": "Emerald Siren of the Biopunk Sanctuary",
+      "signal": "Signal_018 - Biopunk",
+      "signal_short": "SIGNAL 018",
+      "group": "Main",
+      "image": "gallery/SIGNAL_018/Emerald_Siren_of_the_Biopunk_Sanctuary.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_018_Enchanted_Emerald_Garden_Portrait",
+      "title": "Enchanted Emerald Garden Portrait",
+      "signal": "Signal_018 - Biopunk",
+      "signal_short": "SIGNAL 018",
+      "group": "Main",
+      "image": "gallery/SIGNAL_018/Enchanted_Emerald_Garden_Portrait.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_018_Lavender_Bloom_in_the_Seed_Vault",
+      "title": "Lavender Bloom in the Seed Vault",
+      "signal": "Signal_018 - Biopunk",
+      "signal_short": "SIGNAL 018",
+      "group": "Main",
+      "image": "gallery/SIGNAL_018/Lavender_Bloom_in_the_Seed_Vault.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_018_Oceanic_Nursery_Beneath_the_Glow",
+      "title": "Oceanic Nursery Beneath the Glow",
+      "signal": "Signal_018 - Biopunk",
+      "signal_short": "SIGNAL 018",
+      "group": "Main",
+      "image": "gallery/SIGNAL_018/Oceanic_Nursery_Beneath_the_Glow.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_018_Symbiotic_Express__Violet_Garden_Reverie",
+      "title": "Symbiotic Express Violet Garden Reverie",
+      "signal": "Signal_018 - Biopunk",
+      "signal_short": "SIGNAL 018",
+      "group": "Main",
+      "image": "gallery/SIGNAL_018/Symbiotic_Express__Violet_Garden_Reverie.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_018_Auburn_Enchantress_in_a_Biotech_Garden",
+      "title": "Auburn Enchantress in a Biotech Garden",
+      "signal": "Signal_018 - Biopunk",
+      "signal_short": "SIGNAL 018",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_018/Auburn_Enchantress_in_a_Biotech_Garden.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_018_Bioluminescent_Bridge_to_the_Living_City",
+      "title": "Bioluminescent Bridge to the Living City",
+      "signal": "Signal_018 - Biopunk",
+      "signal_short": "SIGNAL 018",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_018/Bioluminescent_Bridge_to_the_Living_City.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_018_Bioluminescent_Elven_Cityscape",
+      "title": "Bioluminescent Elven Cityscape",
+      "signal": "Signal_018 - Biopunk",
+      "signal_short": "SIGNAL 018",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_018/Bioluminescent_Elven_Cityscape.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_018_Bioluminescent_Orchid_in_a_Living_Vessel",
+      "title": "Bioluminescent Orchid in a Living Vessel",
+      "signal": "Signal_018 - Biopunk",
+      "signal_short": "SIGNAL 018",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_018/Bioluminescent_Orchid_in_a_Living_Vessel.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_018_Bioluminescent_Vessel_Reverie",
+      "title": "Bioluminescent Vessel Reverie",
+      "signal": "Signal_018 - Biopunk",
+      "signal_short": "SIGNAL 018",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_018/Bioluminescent_Vessel_Reverie.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_018_Biopunk_Garden_City_Muse",
+      "title": "Biopunk Garden City Muse",
+      "signal": "Signal_018 - Biopunk",
+      "signal_short": "SIGNAL 018",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_018/Biopunk_Garden_City_Muse.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_018_Biopunk_Pavilion_Sunset_Recline",
+      "title": "Biopunk Pavilion Sunset Recline",
+      "signal": "Signal_018 - Biopunk",
+      "signal_short": "SIGNAL 018",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_018/Biopunk_Pavilion_Sunset_Recline.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_018_Emerald_Core__Biopunk_Oracle",
+      "title": "Emerald Core Biopunk Oracle",
+      "signal": "Signal_018 - Biopunk",
+      "signal_short": "SIGNAL 018",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_018/Emerald_Core__Biopunk_Oracle.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_018_Emerald_Falls_Bioluminescent_City",
+      "title": "Emerald Falls Bioluminescent City",
+      "signal": "Signal_018 - Biopunk",
+      "signal_short": "SIGNAL 018",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_018/Emerald_Falls_Bioluminescent_City.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_018_Emerald_Garden_Elven_Muse",
+      "title": "Emerald Garden Elven Muse",
+      "signal": "Signal_018 - Biopunk",
+      "signal_short": "SIGNAL 018",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_018/Emerald_Garden_Elven_Muse.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_018_Emerald_Twilight_Over_the_Living_City",
+      "title": "Emerald Twilight Over the Living City",
+      "signal": "Signal_018 - Biopunk",
+      "signal_short": "SIGNAL 018",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_018/Emerald_Twilight_Over_the_Living_City.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_018_Lavender_Elf_and_Luminous_Crystal_Orchid",
+      "title": "Lavender Elf and Luminous Crystal Orchid",
+      "signal": "Signal_018 - Biopunk",
+      "signal_short": "SIGNAL 018",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_018/Lavender_Elf_and_Luminous_Crystal_Orchid.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_018_Silver-Braided_Biopunk_Empress",
+      "title": "Silver Braided Biopunk Empress",
+      "signal": "Signal_018 - Biopunk",
+      "signal_short": "SIGNAL 018",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_018/Silver-Braided_Biopunk_Empress.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_018_Sunset_Lounge_on_the_Symbiotic_Express",
+      "title": "Sunset Lounge on the Symbiotic Express",
+      "signal": "Signal_018 - Biopunk",
+      "signal_short": "SIGNAL 018",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_018/Sunset_Lounge_on_the_Symbiotic_Express.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_017_grok-image-05ecf7de-7938-4a76-8ca1-f988aec5c7e0",
+      "title": "SIGNAL 017 — Archive Study #01",
+      "signal": "Signal_017 - Museum",
+      "signal_short": "SIGNAL 017",
+      "group": "Main",
+      "image": "gallery/SIGNAL_017/grok-image-05ecf7de-7938-4a76-8ca1-f988aec5c7e0.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_017_grok-image-119d4840-89f5-42fb-8b12-d9b59a69db01",
+      "title": "SIGNAL 017 — Archive Study #02",
+      "signal": "Signal_017 - Museum",
+      "signal_short": "SIGNAL 017",
+      "group": "Main",
+      "image": "gallery/SIGNAL_017/grok-image-119d4840-89f5-42fb-8b12-d9b59a69db01.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_017_grok-image-21125906-6857-4905-86f3-eb55588d614a",
+      "title": "SIGNAL 017 — Archive Study #03",
+      "signal": "Signal_017 - Museum",
+      "signal_short": "SIGNAL 017",
+      "group": "Main",
+      "image": "gallery/SIGNAL_017/grok-image-21125906-6857-4905-86f3-eb55588d614a.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_017_grok-image-349f356a-e549-4e9e-b3eb-1e77c17162b6",
+      "title": "SIGNAL 017 — Archive Study #04",
+      "signal": "Signal_017 - Museum",
+      "signal_short": "SIGNAL 017",
+      "group": "Main",
+      "image": "gallery/SIGNAL_017/grok-image-349f356a-e549-4e9e-b3eb-1e77c17162b6.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_017_grok-image-37c14dd3-5bad-4dd7-9154-0fd45b37f300",
+      "title": "SIGNAL 017 — Archive Study #05",
+      "signal": "Signal_017 - Museum",
+      "signal_short": "SIGNAL 017",
+      "group": "Main",
+      "image": "gallery/SIGNAL_017/grok-image-37c14dd3-5bad-4dd7-9154-0fd45b37f300.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_017_grok-image-84e7e91b-2fbd-4593-a9b1-62eb04ccdd09",
+      "title": "SIGNAL 017 — Archive Study #06",
+      "signal": "Signal_017 - Museum",
+      "signal_short": "SIGNAL 017",
+      "group": "Main",
+      "image": "gallery/SIGNAL_017/grok-image-84e7e91b-2fbd-4593-a9b1-62eb04ccdd09.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_016_grok-image-46930594-5bc8-417f-9814-9d80efe7a410",
+      "title": "SIGNAL 016 — Archive Study #01",
+      "signal": "Signal_016 - Constellations",
+      "signal_short": "SIGNAL 016",
+      "group": "Main",
+      "image": "gallery/SIGNAL_016/grok-image-46930594-5bc8-417f-9814-9d80efe7a410.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_016_grok-image-6919d485-3710-4d25-bf57-1dca4a5952c9",
+      "title": "SIGNAL 016 — Archive Study #02",
+      "signal": "Signal_016 - Constellations",
+      "signal_short": "SIGNAL 016",
+      "group": "Main",
+      "image": "gallery/SIGNAL_016/grok-image-6919d485-3710-4d25-bf57-1dca4a5952c9.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_016_grok-image-9de0d0ec-efa6-48e8-a6aa-8c445c7d7cc6",
+      "title": "SIGNAL 016 — Archive Study #03",
+      "signal": "Signal_016 - Constellations",
+      "signal_short": "SIGNAL 016",
+      "group": "Main",
+      "image": "gallery/SIGNAL_016/grok-image-9de0d0ec-efa6-48e8-a6aa-8c445c7d7cc6.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_016_grok-image-d5febe75-7c0e-4736-b7f3-2d5b70edcde2",
+      "title": "SIGNAL 016 — Archive Study #04",
+      "signal": "Signal_016 - Constellations",
+      "signal_short": "SIGNAL 016",
+      "group": "Main",
+      "image": "gallery/SIGNAL_016/grok-image-d5febe75-7c0e-4736-b7f3-2d5b70edcde2.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_016_grok-image-fd91cadb-cece-481c-95d8-db75fd7d8593",
+      "title": "SIGNAL 016 — Archive Study #05",
+      "signal": "Signal_016 - Constellations",
+      "signal_short": "SIGNAL 016",
+      "group": "Main",
+      "image": "gallery/SIGNAL_016/grok-image-fd91cadb-cece-481c-95d8-db75fd7d8593.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_015_signal_015",
+      "title": "signal 015",
+      "signal": "Signal_015 - Vampiric",
+      "signal_short": "SIGNAL 015",
+      "group": "Main",
+      "image": "gallery/SIGNAL_015/signal_015.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_014_Guardian_of_the_Floating_Isles",
+      "title": "Guardian of the Floating Isles",
+      "signal": "Signal_014 - Skybound",
+      "signal_short": "SIGNAL 014",
+      "group": "Main",
+      "image": "gallery/SIGNAL_014/Guardian_of_the_Floating_Isles.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_014_The_Ancient_Mechanism",
+      "title": "The Ancient Mechanism",
+      "signal": "Signal_014 - Skybound",
+      "signal_short": "SIGNAL 014",
+      "group": "Main",
+      "image": "gallery/SIGNAL_014/The_Ancient_Mechanism.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_014_The_Celestial_Cartographer",
+      "title": "The Celestial Cartographer",
+      "signal": "Signal_014 - Skybound",
+      "signal_short": "SIGNAL 014",
+      "group": "Main",
+      "image": "gallery/SIGNAL_014/The_Celestial_Cartographer.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_014_The_Horizon_Seeker",
+      "title": "The Horizon Seeker",
+      "signal": "Signal_014 - Skybound",
+      "signal_short": "SIGNAL 014",
+      "group": "Main",
+      "image": "gallery/SIGNAL_014/The_Horizon_Seeker.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_014_The_Path_Beyond",
+      "title": "The Path Beyond",
+      "signal": "Signal_014 - Skybound",
+      "signal_short": "SIGNAL 014",
+      "group": "Main",
+      "image": "gallery/SIGNAL_014/The_Path_Beyond.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_014_The_Skybound_Sentinel",
+      "title": "The Skybound Sentinel",
+      "signal": "Signal_014 - Skybound",
+      "signal_short": "SIGNAL 014",
+      "group": "Main",
+      "image": "gallery/SIGNAL_014/The_Skybound_Sentinel.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_014_Between_Heaven_and_Earth",
+      "title": "Between Heaven and Earth",
+      "signal": "Signal_014 - Skybound",
+      "signal_short": "SIGNAL 014",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_014/Between_Heaven_and_Earth.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_014_Daughter_of_the_Dunes",
+      "title": "Daughter of the Dunes",
+      "signal": "Signal_014 - Skybound",
+      "signal_short": "SIGNAL 014",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_014/Daughter_of_the_Dunes.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_014_The_Ivory_Mirage",
+      "title": "The Ivory Mirage",
+      "signal": "Signal_014 - Skybound",
+      "signal_short": "SIGNAL 014",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_014/The_Ivory_Mirage.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_014_The_Wanderer_s_Rest",
+      "title": "The Wanderer's Rest",
+      "signal": "Signal_014 - Skybound",
+      "signal_short": "SIGNAL 014",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_014/The_Wanderer_s_Rest.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_013_Desert_Skimmer_at_Sunset",
+      "title": "Desert Skimmer at Sunset",
+      "signal": "Signal_013 - Desert Mirage",
+      "signal_short": "SIGNAL 013",
+      "group": "Main",
+      "image": "gallery/SIGNAL_013/Desert_Skimmer_at_Sunset.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_013_Desert_Sunset_Heroine_Beneath_Ancient_Ruins",
+      "title": "Desert Sunset Heroine Beneath Ancient Ruins",
+      "signal": "Signal_013 - Desert Mirage",
+      "signal_short": "SIGNAL 013",
+      "group": "Main",
+      "image": "gallery/SIGNAL_013/Desert_Sunset_Heroine_Beneath_Ancient_Ruins.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_013_Desert_Sunset_Sci-Fi_Rendezvous",
+      "title": "Desert Sunset Sci Fi Rendezvous",
+      "signal": "Signal_013 - Desert Mirage",
+      "signal_short": "SIGNAL 013",
+      "group": "Main",
+      "image": "gallery/SIGNAL_013/Desert_Sunset_Sci-Fi_Rendezvous.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_013_Golden_Oasis_Terrace_Retreat",
+      "title": "Golden Oasis Terrace Retreat",
+      "signal": "Signal_013 - Desert Mirage",
+      "signal_short": "SIGNAL 013",
+      "group": "Main",
+      "image": "gallery/SIGNAL_013/Golden_Oasis_Terrace_Retreat.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_013_Moonlit_Desert_Lounge_Elegance",
+      "title": "Moonlit Desert Lounge Elegance",
+      "signal": "Signal_013 - Desert Mirage",
+      "signal_short": "SIGNAL 013",
+      "group": "Main",
+      "image": "gallery/SIGNAL_013/Moonlit_Desert_Lounge_Elegance.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_013_Opaline_Sunrise_Desert_Muse",
+      "title": "Opaline Sunrise Desert Muse",
+      "signal": "Signal_013 - Desert Mirage",
+      "signal_short": "SIGNAL 013",
+      "group": "Main",
+      "image": "gallery/SIGNAL_013/Opaline_Sunrise_Desert_Muse.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_013_Celestial_Observatory_Elf_Reclining_on_Stone_Terrace",
+      "title": "Celestial Observatory Elf Reclining on Stone Terrace",
+      "signal": "Signal_013 - Desert Mirage",
+      "signal_short": "SIGNAL 013",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_013/Celestial_Observatory_Elf_Reclining_on_Stone_Terrace.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_013_Copper_Curls_at_the_Oasis_Pool",
+      "title": "Copper Curls at the Oasis Pool",
+      "signal": "Signal_013 - Desert Mirage",
+      "signal_short": "SIGNAL 013",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_013/Copper_Curls_at_the_Oasis_Pool.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_013_Crimson_Sunset_on_the_Futuristic_Runway",
+      "title": "Crimson Sunset on the Futuristic Runway",
+      "signal": "Signal_013 - Desert Mirage",
+      "signal_short": "SIGNAL 013",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_013/Crimson_Sunset_on_the_Futuristic_Runway.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_013_Desert_Terrace_in_Golden_Light",
+      "title": "Desert Terrace in Golden Light",
+      "signal": "Signal_013 - Desert Mirage",
+      "signal_short": "SIGNAL 013",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_013/Desert_Terrace_in_Golden_Light.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_013_Futuristic_Desert_Sunset_Heroine",
+      "title": "Futuristic Desert Sunset Heroine",
+      "signal": "Signal_013 - Desert Mirage",
+      "signal_short": "SIGNAL 013",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_013/Futuristic_Desert_Sunset_Heroine.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_013_Luxe_Teal_Lounge_Tea_Portrait",
+      "title": "Luxe Teal Lounge Tea Portrait",
+      "signal": "Signal_013 - Desert Mirage",
+      "signal_short": "SIGNAL 013",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_013/Luxe_Teal_Lounge_Tea_Portrait.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_013_Moonlit_Desert_Lounge_Aboard_the_Caravan",
+      "title": "Moonlit Desert Lounge Aboard the Caravan",
+      "signal": "Signal_013 - Desert Mirage",
+      "signal_short": "SIGNAL 013",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_013/Moonlit_Desert_Lounge_Aboard_the_Caravan.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_013_Moonlit_Desert_Lounge_Portrait",
+      "title": "Moonlit Desert Lounge Portrait",
+      "signal": "Signal_013 - Desert Mirage",
+      "signal_short": "SIGNAL 013",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_013/Moonlit_Desert_Lounge_Portrait.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_013_Oasis_Temple_by_Turquoise_Waters",
+      "title": "Oasis Temple by Turquoise Waters",
+      "signal": "Signal_013 - Desert Mirage",
+      "signal_short": "SIGNAL 013",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_013/Oasis_Temple_by_Turquoise_Waters.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_013_Rainy_Night_Maglev_Departure",
+      "title": "Rainy Night Maglev Departure",
+      "signal": "Signal_013 - Desert Mirage",
+      "signal_short": "SIGNAL 013",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_013/Rainy_Night_Maglev_Departure.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_013_Solar_Canyon_Sentinel",
+      "title": "Solar Canyon Sentinel",
+      "signal": "Signal_013 - Desert Mirage",
+      "signal_short": "SIGNAL 013",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_013/Solar_Canyon_Sentinel.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_013_Sunset_Over_the_Reflective_Glass_Desert",
+      "title": "Sunset Over the Reflective Glass Desert",
+      "signal": "Signal_013 - Desert Mirage",
+      "signal_short": "SIGNAL 013",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_013/Sunset_Over_the_Reflective_Glass_Desert.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_013_Sunset_Stargazer_at_the_Desert_Outpost",
+      "title": "Sunset Stargazer at the Desert Outpost",
+      "signal": "Signal_013 - Desert Mirage",
+      "signal_short": "SIGNAL 013",
+      "group": "Extras",
+      "image": "gallery/SIGNAL_013/Sunset_Stargazer_at_the_Desert_Outpost.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_012_grok-image-5b8dc5d4-5916-4f07-b0b7-b5bd80fd85fe",
+      "title": "SIGNAL 012 — Archive Study #01",
+      "signal": "Signal_012 - Japan",
+      "signal_short": "SIGNAL 012",
+      "group": "Main",
+      "image": "gallery/SIGNAL_012/grok-image-5b8dc5d4-5916-4f07-b0b7-b5bd80fd85fe.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_012_grok-image-9d3c7b9c-0ce8-4bd8-887d-7798a40a59e6",
+      "title": "SIGNAL 012 — Archive Study #02",
+      "signal": "Signal_012 - Japan",
+      "signal_short": "SIGNAL 012",
+      "group": "Main",
+      "image": "gallery/SIGNAL_012/grok-image-9d3c7b9c-0ce8-4bd8-887d-7798a40a59e6.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_012_grok-image-b0994521-bc88-4583-8293-6aea0df14767",
+      "title": "SIGNAL 012 — Archive Study #03",
+      "signal": "Signal_012 - Japan",
+      "signal_short": "SIGNAL 012",
+      "group": "Main",
+      "image": "gallery/SIGNAL_012/grok-image-b0994521-bc88-4583-8293-6aea0df14767.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_012_grok-image-cd7fa09f-adab-4c8e-8b62-b1ce813fc2c0",
+      "title": "SIGNAL 012 — Archive Study #04",
+      "signal": "Signal_012 - Japan",
+      "signal_short": "SIGNAL 012",
+      "group": "Main",
+      "image": "gallery/SIGNAL_012/grok-image-cd7fa09f-adab-4c8e-8b62-b1ce813fc2c0.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_012_grok-image-d5095f57-b345-48d0-93e9-92efbc7e133d",
+      "title": "SIGNAL 012 — Archive Study #05",
+      "signal": "Signal_012 - Japan",
+      "signal_short": "SIGNAL 012",
+      "group": "Main",
+      "image": "gallery/SIGNAL_012/grok-image-d5095f57-b345-48d0-93e9-92efbc7e133d.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_012_grok-image-e8b0bf3e-b8ee-415e-a2a3-c9aff11e8110",
+      "title": "SIGNAL 012 — Archive Study #06",
+      "signal": "Signal_012 - Japan",
+      "signal_short": "SIGNAL 012",
+      "group": "Main",
+      "image": "gallery/SIGNAL_012/grok-image-e8b0bf3e-b8ee-415e-a2a3-c9aff11e8110.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_012_grok-image-f44a6990-c5b6-4a29-85c2-e725aa982f1b",
+      "title": "SIGNAL 012 — Archive Study #07",
+      "signal": "Signal_012 - Japan",
+      "signal_short": "SIGNAL 012",
+      "group": "Main",
+      "image": "gallery/SIGNAL_012/grok-image-f44a6990-c5b6-4a29-85c2-e725aa982f1b.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_012_grok-image-f778aa5c-7550-4afd-82b8-36454e3b13d2",
+      "title": "SIGNAL 012 — Archive Study #08",
+      "signal": "Signal_012 - Japan",
+      "signal_short": "SIGNAL 012",
+      "group": "Main",
+      "image": "gallery/SIGNAL_012/grok-image-f778aa5c-7550-4afd-82b8-36454e3b13d2.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_011_grok-image-267a9782-66bb-4ae0-b1a6-0ff3884d40d6",
+      "title": "SIGNAL 011 — Archive Study #01",
+      "signal": "Signal_011 - Eclipse",
+      "signal_short": "SIGNAL 011",
+      "group": "Main",
+      "image": "gallery/SIGNAL_011/grok-image-267a9782-66bb-4ae0-b1a6-0ff3884d40d6.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_011_grok-image-3077afa4-4ad6-44b3-b937-ec56922ecdc1",
+      "title": "SIGNAL 011 — Archive Study #02",
+      "signal": "Signal_011 - Eclipse",
+      "signal_short": "SIGNAL 011",
+      "group": "Main",
+      "image": "gallery/SIGNAL_011/grok-image-3077afa4-4ad6-44b3-b937-ec56922ecdc1.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_011_grok-image-3399c381-0248-405d-b04a-0cf3f4b29e3c",
+      "title": "SIGNAL 011 — Archive Study #03",
+      "signal": "Signal_011 - Eclipse",
+      "signal_short": "SIGNAL 011",
+      "group": "Main",
+      "image": "gallery/SIGNAL_011/grok-image-3399c381-0248-405d-b04a-0cf3f4b29e3c.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_011_grok-image-93904441-2307-4a81-89c9-3380413d6f41_1",
+      "title": "SIGNAL 011 — Archive Study #04",
+      "signal": "Signal_011 - Eclipse",
+      "signal_short": "SIGNAL 011",
+      "group": "Main",
+      "image": "gallery/SIGNAL_011/grok-image-93904441-2307-4a81-89c9-3380413d6f41_1.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_011_grok-image-93904441-2307-4a81-89c9-3380413d6f41",
+      "title": "SIGNAL 011 — Archive Study #05",
+      "signal": "Signal_011 - Eclipse",
+      "signal_short": "SIGNAL 011",
+      "group": "Main",
+      "image": "gallery/SIGNAL_011/grok-image-93904441-2307-4a81-89c9-3380413d6f41.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_011_grok-image-acecefa4-1c64-4f61-a6aa-db33cc7855ca",
+      "title": "SIGNAL 011 — Archive Study #06",
+      "signal": "Signal_011 - Eclipse",
+      "signal_short": "SIGNAL 011",
+      "group": "Main",
+      "image": "gallery/SIGNAL_011/grok-image-acecefa4-1c64-4f61-a6aa-db33cc7855ca.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_011_grok-image-e2445d34-361d-42c5-8696-2646abfd7711",
+      "title": "SIGNAL 011 — Archive Study #07",
+      "signal": "Signal_011 - Eclipse",
+      "signal_short": "SIGNAL 011",
+      "group": "Main",
+      "image": "gallery/SIGNAL_011/grok-image-e2445d34-361d-42c5-8696-2646abfd7711.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_011_grok-image-e6f98afa-db57-465d-b695-de4720d8a16a",
+      "title": "SIGNAL 011 — Archive Study #08",
+      "signal": "Signal_011 - Eclipse",
+      "signal_short": "SIGNAL 011",
+      "group": "Main",
+      "image": "gallery/SIGNAL_011/grok-image-e6f98afa-db57-465d-b695-de4720d8a16a.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_010_Lavender_Mermaid_Amid_Crimson_Coral",
+      "title": "Lavender Mermaid Amid Crimson Coral",
+      "signal": "Signal_010 - Abyss, Ocean",
+      "signal_short": "SIGNAL 010",
+      "group": "Main",
+      "image": "gallery/SIGNAL_010/Lavender_Mermaid_Amid_Crimson_Coral.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_010_Undersea_Hangar_Reverie",
+      "title": "Undersea Hangar Reverie",
+      "signal": "Signal_010 - Abyss, Ocean",
+      "signal_short": "SIGNAL 010",
+      "group": "Main",
+      "image": "gallery/SIGNAL_010/Undersea_Hangar_Reverie.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_010_Underwater_Lounge_Reverie",
+      "title": "Underwater Lounge Reverie",
+      "signal": "Signal_010 - Abyss, Ocean",
+      "signal_short": "SIGNAL 010",
+      "group": "Main",
+      "image": "gallery/SIGNAL_010/Underwater_Lounge_Reverie.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_010_Underwater_Observatory_and_Sunken_Ruins",
+      "title": "Underwater Observatory and Sunken Ruins",
+      "signal": "Signal_010 - Abyss, Ocean",
+      "signal_short": "SIGNAL 010",
+      "group": "Main",
+      "image": "gallery/SIGNAL_010/Underwater_Observatory_and_Sunken_Ruins.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_010_Underwater_Orchid_Observatory_Muse",
+      "title": "Underwater Orchid Observatory Muse",
+      "signal": "Signal_010 - Abyss, Ocean",
+      "signal_short": "SIGNAL 010",
+      "group": "Main",
+      "image": "gallery/SIGNAL_010/Underwater_Orchid_Observatory_Muse.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_009_signal_009",
+      "title": "signal 009",
+      "signal": "Signal_009 - Melancholic Dreamwave",
+      "signal_short": "SIGNAL 009",
+      "group": "Main",
+      "image": "gallery/SIGNAL_009/signal_009.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_008_Crimson_Elegance_in_the_Elevator_Atrium",
+      "title": "Crimson Elegance in the Elevator Atrium",
+      "signal": "Signal_008 - Neon Cyberpunk",
+      "signal_short": "SIGNAL 008",
+      "group": "Main",
+      "image": "gallery/SIGNAL_008/Crimson_Elegance_in_the_Elevator_Atrium.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_008_Neon_Laundromat_Cyberpunk_Muse",
+      "title": "Neon Laundromat Cyberpunk Muse",
+      "signal": "Signal_008 - Neon Cyberpunk",
+      "signal_short": "SIGNAL 008",
+      "group": "Main",
+      "image": "gallery/SIGNAL_008/Neon_Laundromat_Cyberpunk_Muse.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_008_Neon_Lounge_Muse",
+      "title": "Neon Lounge Muse",
+      "signal": "Signal_008 - Neon Cyberpunk",
+      "signal_short": "SIGNAL 008",
+      "group": "Main",
+      "image": "gallery/SIGNAL_008/Neon_Lounge_Muse.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_008_Neon_Noir_Cyberpunk_Empress",
+      "title": "Neon Noir Cyberpunk Empress",
+      "signal": "Signal_008 - Neon Cyberpunk",
+      "signal_short": "SIGNAL 008",
+      "group": "Main",
+      "image": "gallery/SIGNAL_008/Neon_Noir_Cyberpunk_Empress.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_008_Neon_Rain_Emerald_Allure",
+      "title": "Neon Rain, Emerald Allure",
+      "signal": "Signal_008 - Neon Cyberpunk",
+      "signal_short": "SIGNAL 008",
+      "group": "Main",
+      "image": "gallery/SIGNAL_008/Neon_Rain_Emerald_Allure.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_008_Neon_Rider_in_the_Charging_Bay",
+      "title": "Neon Rider in the Charging Bay",
+      "signal": "Signal_008 - Neon Cyberpunk",
+      "signal_short": "SIGNAL 008",
+      "group": "Main",
+      "image": "gallery/SIGNAL_008/Neon_Rider_in_the_Charging_Bay.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_007_signal_007",
+      "title": "signal 007",
+      "signal": "Signal_007 - Aggressive",
+      "signal_short": "SIGNAL 007",
+      "group": "Main",
+      "image": "gallery/SIGNAL_007/signal_007.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_006_signal_006",
+      "title": "signal 006",
+      "signal": "Signal_006 - Cosmic",
+      "signal_short": "SIGNAL 006",
+      "group": "Main",
+      "image": "gallery/SIGNAL_006/signal_006.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_005_signal_005",
+      "title": "signal 005",
+      "signal": "Signal_005 - Cyberpunk",
+      "signal_short": "SIGNAL 005",
+      "group": "Main",
+      "image": "gallery/SIGNAL_005/signal_005.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_004_signal_004",
+      "title": "signal 004",
+      "signal": "Signal_004 - Retro",
+      "signal_short": "SIGNAL 004",
+      "group": "Main",
+      "image": "gallery/SIGNAL_004/signal_004.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_003_signal_003",
+      "title": "signal 003",
+      "signal": "Signal_003 - Agressive",
+      "signal_short": "SIGNAL 003",
+      "group": "Main",
+      "image": "gallery/SIGNAL_003/signal_003.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_002_signal_002",
+      "title": "signal 002",
+      "signal": "Signal_002 - Dark",
+      "signal_short": "SIGNAL 002",
+      "group": "Main",
+      "image": "gallery/SIGNAL_002/signal_002.jpg",
+      "youtube_url": "https://www.youtube.com/@CHIBA-fm",
+      "kofi_url": "https://ko-fi.com/chiba_customs/shop"
+    },
+    {
+      "id": "SIGNAL_001_signal_001",
+      "title": "signal 001",
+      "signal": "Signal_001 - Space",
+      "signal_short": "SIGNAL 001",
+      "group": "Main",
+      "image": "gallery/SIGNAL_001/signal_001.jpg",
       "youtube_url": "https://www.youtube.com/@CHIBA-fm",
       "kofi_url": "https://ko-fi.com/chiba_customs/shop"
     }
