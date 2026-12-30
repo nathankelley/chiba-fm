@@ -3,15 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CHIBA FM — Atmospheric Music &amp; Imagined Worlds</title>
-  <meta name="description" content="CHIBA FM — Long-form atmospheric cyberpunk music compilations, retro-futuristic anime artwork, and 4K digital wallpaper collections." />
+  <title>CHIBA FM — Atmospheric Music &amp; Visual Archive</title>
+  <meta name="description" content="CHIBA FM — Long-form atmospheric cyberpunk music compilations, retro-futuristic anime artwork archive, and 4K digital wallpaper collections." />
   <style>
     :root {
-      --bg: #0b0d14;
-      --panel: #121622;
-      --border: #232b3e;
+      --bg: #090b12;
+      --panel: #111521;
+      --panel-hover: #171d2e;
+      --border: #222a3e;
       --text: #e8ecf5;
-      --muted: #8f9db8;
+      --muted: #8b99b5;
       --pink: #e6347a;
       --cyan: #38e4ff;
     }
@@ -20,26 +21,32 @@
       min-height: 100vh;
       font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Inter, sans-serif;
       background:
-        radial-gradient(circle at 18% 15%, rgba(230, 52, 122, 0.16), transparent 42%),
-        radial-gradient(circle at 82% 80%, rgba(56, 228, 255, 0.12), transparent 45%),
+        radial-gradient(circle at 15% 8%, rgba(230, 52, 122, 0.16), transparent 36%),
+        radial-gradient(circle at 85% 22%, rgba(56, 228, 255, 0.11), transparent 40%),
         var(--bg);
       color: var(--text);
       line-height: 1.6;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      padding: 48px 20px 36px;
+      padding: 36px 20px 56px;
     }
-    .container {
+    .wrap {
       width: 100%;
-      max-width: 760px;
+      max-width: 1200px;
+      margin: 0 auto;
     }
-    .card {
-      background: rgba(18, 22, 34, 0.92);
+    .hero {
+      background: rgba(17, 21, 33, 0.92);
       border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 40px 36px;
-      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.48);
+      padding: 34px 32px;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45);
+      margin-bottom: 28px;
+    }
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 20px;
     }
     .badge {
       display: inline-block;
@@ -51,73 +58,246 @@
       background: rgba(56, 228, 255, 0.08);
       padding: 4px 12px;
       border-radius: 999px;
-      margin-bottom: 18px;
+      margin-bottom: 14px;
     }
     h1 {
-      font-size: clamp(2rem, 5vw, 3rem);
+      font-size: clamp(2rem, 4.5vw, 2.9rem);
       letter-spacing: 0.14em;
       font-weight: 700;
-      margin-bottom: 8px;
+      margin-bottom: 6px;
     }
     .tagline {
-      font-size: 1.1rem;
+      font-size: 1.05rem;
       color: var(--muted);
-      margin-bottom: 28px;
     }
     .links {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 12px;
-      margin-bottom: 32px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px;
     }
     .btn {
-      display: flex;
-      flex-direction: column;
-      gap: 3px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
       text-decoration: none;
       color: var(--text);
-      background: #181e2e;
+      background: #171d2d;
       border: 1px solid #2b354d;
-      border-radius: 10px;
-      padding: 14px 16px;
+      border-radius: 9px;
+      padding: 10px 16px;
+      font-size: 0.92rem;
+      font-weight: 600;
       transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+      cursor: pointer;
     }
     .btn:hover {
-      transform: translateY(-2px);
+      transform: translateY(-1px);
       border-color: var(--cyan);
-      background: #1d2538;
+      background: #1e263b;
     }
     .btn.primary {
-      border-color: rgba(230, 52, 122, 0.65);
-      background: linear-gradient(135deg, rgba(230, 52, 122, 0.22), rgba(24, 30, 46, 0.95));
+      background: linear-gradient(135deg, #d92b6e, #b8215c);
+      border-color: #ff4d94;
+      color: #ffffff;
     }
     .btn.primary:hover {
-      border-color: var(--pink);
+      background: linear-gradient(135deg, #ed357c, #cf2667);
     }
-    .btn-title {
-      font-weight: 600;
-      font-size: 0.98rem;
+    .btn.cyan {
+      background: rgba(24, 52, 68, 0.9);
+      border-color: #2da9c8;
+      color: #d9f9ff;
     }
-    .btn-sub {
-      font-size: 0.82rem;
+    .about-note {
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
       color: var(--muted);
     }
-    .about {
-      border-top: 1px solid var(--border);
-      padding-top: 24px;
-      display: grid;
-      gap: 14px;
-      color: #c8d1e4;
-      font-size: 0.95rem;
+
+    /* Gallery Toolbar */
+    .gallery-section {
+      margin-bottom: 36px;
     }
-    .about h2 {
-      font-size: 0.9rem;
+    .gallery-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+    .gallery-head h2 {
+      font-size: 1.05rem;
       letter-spacing: 0.14em;
       text-transform: uppercase;
       color: var(--cyan);
     }
+    .gallery-meta {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .pill {
+      background: #141927;
+      border: 1px solid var(--border);
+      color: #b7c4dc;
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 0.83rem;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .pill:hover {
+      border-color: #3f4e72;
+      color: #ffffff;
+    }
+    .pill.active {
+      background: rgba(56, 228, 255, 0.14);
+      border-color: var(--cyan);
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    /* Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 16px;
+    }
+    .art-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+      display: flex;
+      flex-direction: column;
+    }
+    .art-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(56, 228, 255, 0.65);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+    }
+    .art-thumb {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      background: #0c0f18;
+      display: block;
+    }
+    .art-info {
+      padding: 12px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .art-title {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .art-sig {
+      font-size: 0.74rem;
+      letter-spacing: 0.06em;
+      color: var(--cyan);
+      background: rgba(56, 228, 255, 0.09);
+      border: 1px solid rgba(56, 228, 255, 0.25);
+      padding: 2px 8px;
+      border-radius: 999px;
+      flex-shrink: 0;
+    }
+    .empty-state {
+      background: var(--panel);
+      border: 1px dashed var(--border);
+      border-radius: 12px;
+      padding: 40px 24px;
+      text-align: center;
+      color: var(--muted);
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(6, 8, 14, 0.92);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+      padding: 24px;
+    }
+    .lightbox.open {
+      display: flex;
+    }
+    .lb-inner {
+      width: 100%;
+      max-width: 1080px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .lb-stage {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .lb-stage img {
+      max-width: 100%;
+      max-height: 74vh;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+    }
+    .lb-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(17, 21, 33, 0.85);
+      border: 1px solid #36415c;
+      color: #ffffff;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      font-size: 1.3rem;
+      cursor: pointer;
+    }
+    .lb-nav:hover { border-color: var(--cyan); }
+    .lb-prev { left: 10px; }
+    .lb-next { right: 10px; }
+    .lb-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 18px;
+    }
+    .lb-meta h3 { font-size: 1.05rem; margin-bottom: 2px; }
+    .lb-meta p { font-size: 0.85rem; color: var(--muted); }
+    .lb-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+
     footer {
-      margin-top: 26px;
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
@@ -125,56 +305,52 @@
       gap: 12px;
       font-size: 0.86rem;
       color: var(--muted);
-      padding: 0 6px;
     }
-    footer a {
-      color: var(--cyan);
-      text-decoration: none;
-    }
-    footer a:hover {
-      text-decoration: underline;
-    }
-    .footer-links {
-      display: flex;
-      gap: 18px;
-    }
+    footer a { color: var(--cyan); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    .footer-links { display: flex; gap: 18px; }
   </style>
 </head>
 <body>
-  <main class="container">
-    <section class="card">
-      <div class="badge">CHIBA FM · OFFICIAL STUDIO HUB</div>
-      <h1>CHIBA FM</h1>
-      <p class="tagline">Atmospheric music. Imagined worlds.</p>
+  <div class="wrap">
+    <header class="hero">
+      <div class="hero-top">
+        <div>
+          <div class="badge">CHIBA FM &middot; OFFICIAL VISUAL ARCHIVE</div>
+          <h1>CHIBA FM</h1>
+          <p class="tagline">Atmospheric music. Imagined worlds.</p>
+        </div>
+      </div>
 
       <nav class="links" aria-label="Official CHIBA FM Links">
         <a class="btn primary" href="https://www.youtube.com/@CHIBA-fm" target="_blank" rel="noopener noreferrer">
-          <span class="btn-title">YouTube Channel</span>
-          <span class="btn-sub">@CHIBA-fm · 2-Hour Signal Mixes</span>
+          YouTube (@CHIBA-fm)
         </a>
-        <a class="btn" href="https://ko-fi.com/chiba_customs/shop" target="_blank" rel="noopener noreferrer">
-          <span class="btn-title">Official Art Shop</span>
-          <span class="btn-sub">4K UHD &amp; High-Fidelity Wallpapers</span>
+        <a class="btn cyan" href="https://ko-fi.com/chiba_customs/shop" target="_blank" rel="noopener noreferrer">
+          4K Wallpaper Vault (Ko-fi)
         </a>
         <a class="btn" href="https://x.com/chibafm" target="_blank" rel="noopener noreferrer">
-          <span class="btn-title">X (Twitter)</span>
-          <span class="btn-sub">@chibafm · Artwork Archives</span>
+          X (@chibafm)
+        </a>
+        <a class="btn" href="./privacy.html">
+          Privacy Policy
         </a>
       </nav>
 
-      <div class="about">
-        <h2>About Chiba FM &amp; SIGNAL Studio</h2>
-        <p>
-          Chiba FM is an independent audiovisual project crafting long-form cyberpunk synthwave,
-          dark ambient, dreamwave, and atmospheric drum &amp; bass sessions paired with curated
-          retro-futuristic anime artwork.
-        </p>
-        <p>
-          <strong>Chiba FM SIGNAL Studio</strong> is our private local desktop production and publishing
-          tool used exclusively by Chiba FM to master audio-reactive videos, prepare high-resolution
-          wallpaper collections, and publish original Chiba FM artwork to our official channels.
-        </p>
+      <p class="about-note">
+        Curated web previews from the <strong>Chiba FM</strong> SIGNAL series, prepared with
+        <strong>Chiba FM SIGNAL Studio</strong>. Lossless 1080p, 1440p, 4K UHD &amp; 4x High-Fidelity
+        desktop wallpaper editions are available in the official Ko-fi Art Shop.
+      </p>
+    </header>
+
+    <section class="gallery-section" aria-label="Artwork Gallery">
+      <div class="gallery-head">
+        <h2>Visual Archive</h2>
+        <span id="galleryCount" class="gallery-meta">Loading archive...</span>
       </div>
+      <div id="filterBar" class="filters"></div>
+      <div id="galleryGrid" class="grid"></div>
     </section>
 
     <footer>
@@ -184,6 +360,141 @@
         <a href="mailto:contact.chiba@gmail.com">contact.chiba@gmail.com</a>
       </div>
     </footer>
-  </main>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Artwork Preview">
+    <div class="lb-inner">
+      <div class="lb-stage">
+        <button id="lbPrev" class="lb-nav lb-prev" aria-label="Previous artwork">&lsaquo;</button>
+        <img id="lbImg" src="" alt="" />
+        <button id="lbNext" class="lb-nav lb-next" aria-label="Next artwork">&rsaquo;</button>
+      </div>
+      <div class="lb-bar">
+        <div class="lb-meta">
+          <h3 id="lbTitle"></h3>
+          <p id="lbSub"></p>
+        </div>
+        <div class="lb-actions">
+          <a id="lbYt" class="btn primary" href="https://www.youtube.com/@CHIBA-fm" target="_blank" rel="noopener noreferrer">Listen on YouTube</a>
+          <a id="lbKofi" class="btn cyan" href="https://ko-fi.com/chiba_customs/shop" target="_blank" rel="noopener noreferrer">Get 4K on Ko-fi</a>
+          <button id="lbClose" class="btn" type="button">Close (Esc)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const grid = document.getElementById("galleryGrid");
+      const filterBar = document.getElementById("filterBar");
+      const countEl = document.getElementById("galleryCount");
+      const lb = document.getElementById("lightbox");
+      const lbImg = document.getElementById("lbImg");
+      const lbTitle = document.getElementById("lbTitle");
+      const lbSub = document.getElementById("lbSub");
+      const lbYt = document.getElementById("lbYt");
+      const lbKofi = document.getElementById("lbKofi");
+
+      let allItems = [];
+      let visibleItems = [];
+      let activeFilter = "ALL";
+      let currentIdx = -1;
+
+      function renderFilters() {
+        filterBar.innerHTML = "";
+        const signals = Array.from(new Set(allItems.map((i) => i.signal_short || i.signal)));
+        const pills = ["ALL", ...signals];
+        pills.forEach((sig) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "pill" + (sig === activeFilter ? " active" : "");
+          btn.textContent = sig === "ALL" ? `All (${allItems.length})` : sig;
+          btn.addEventListener("click", () => {
+            activeFilter = sig;
+            renderFilters();
+            renderGrid();
+          });
+          filterBar.appendChild(btn);
+        });
+      }
+
+      function renderGrid() {
+        visibleItems =
+          activeFilter === "ALL"
+            ? allItems
+            : allItems.filter((i) => (i.signal_short || i.signal) === activeFilter);
+
+        countEl.textContent =
+          visibleItems.length === 1
+            ? "1 illustration"
+            : `${visibleItems.length} illustrations`;
+
+        grid.innerHTML = "";
+        if (!visibleItems.length) {
+          grid.innerHTML =
+            '<div class="empty-state">Archive previews are syncing soon. Visit YouTube or Ko-fi above to explore the latest SIGNALs.</div>';
+          return;
+        }
+
+        visibleItems.forEach((item, idx) => {
+          const card = document.createElement("article");
+          card.className = "art-card";
+          card.innerHTML = `
+            <img class="art-thumb" src="${item.image}" alt="${item.title}" loading="lazy" />
+            <div class="art-info">
+              <div class="art-title" title="${item.title}">${item.title}</div>
+              <span class="art-sig">${item.signal_short || item.signal}</span>
+            </div>
+          `;
+          card.addEventListener("click", () => openLightbox(idx));
+          grid.appendChild(card);
+        });
+      }
+
+      function openLightbox(idx) {
+        if (!visibleItems.length) return;
+        currentIdx = (idx + visibleItems.length) % visibleItems.length;
+        const item = visibleItems[currentIdx];
+        lbImg.src = item.image;
+        lbImg.alt = item.title;
+        lbTitle.textContent = item.title;
+        lbSub.textContent = `${item.signal} · Web Preview (${item.group || "Main"})`;
+        lbYt.href = item.youtube_url || "https://www.youtube.com/@CHIBA-fm";
+        lbKofi.href = item.kofi_url || "https://ko-fi.com/chiba_customs/shop";
+        lb.classList.add("open");
+      }
+
+      function closeLightbox() {
+        lb.classList.remove("open");
+      }
+
+      document.getElementById("lbPrev").addEventListener("click", () => openLightbox(currentIdx - 1));
+      document.getElementById("lbNext").addEventListener("click", () => openLightbox(currentIdx + 1));
+      document.getElementById("lbClose").addEventListener("click", closeLightbox);
+      lb.addEventListener("click", (e) => {
+        if (e.target === lb) closeLightbox();
+      });
+      document.addEventListener("keydown", (e) => {
+        if (!lb.classList.contains("open")) return;
+        if (e.key === "Escape") closeLightbox();
+        if (e.key === "ArrowLeft") openLightbox(currentIdx - 1);
+        if (e.key === "ArrowRight") openLightbox(currentIdx + 1);
+      });
+
+      fetch("./gallery.json", { cache: "no-cache" })
+        .then((r) => (r.ok ? r.json() : { items: [] }))
+        .then((data) => {
+          allItems = Array.isArray(data.items) ? data.items : [];
+          renderFilters();
+          renderGrid();
+        })
+        .catch(() => {
+          allItems = [];
+          renderFilters();
+          renderGrid();
+        });
+    })();
+  </script>
 </body>
 </html>
